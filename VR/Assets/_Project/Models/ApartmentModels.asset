@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d751d0a6f95f074084b0b77d124836e, type: 3}
+  m_Name: ApartmentModels
+  m_EditorClassIdentifier: Assembly-CSharp::FirefighterVR.Environment.ApartmentModels
+  Wall: {fileID: 7281135866676660220, guid: 2667ab857c5bd17449c4969b55f44774, type: 3}
+  DoorWall: {fileID: 4425641949382780407, guid: 98edbbe5b68376f4bb9a6f4d78faace9, type: 3}
+  WindowWall: {fileID: 1572019855477200774, guid: c33a3c53b9cbf3f468618279e8fbd709, type: 3}
+  Floor: {fileID: 7606219744454005137, guid: c8a9e759805110743b15e66e67056645, type: 3}
+  Ceiling: {fileID: 531842694512244496, guid: 2bc5aa61bfa70be4c9f279978a1ce176, type: 3}
+  Table: {fileID: 40559503115545539, guid: 3499142af33d64d4f9e75f0b5d3fa13e, type: 3}
+  Chair: {fileID: 3589134931054605212, guid: 82ff162fc49cffb43acf30d39a2c874c, type: 3}
+  Sofa: {fileID: 2523151516758056524, guid: 7b46955e0749dfe4698245b23eb88d78, type: 3}
+  Bed: {fileID: 5580669874078984084, guid: 09734e082d93323488ed14dc24cb5016, type: 3}
+  Wardrobe: {fileID: 5046632838621256853, guid: 1f23308aa85f9c941a075d4d994c7013, type: 3}
+  Shelving: {fileID: 3929112734093079568, guid: 99f5a2634e84d8d4ab69ae5fc2699e26, type: 3}
+  Flame: {fileID: 1475397123969580009, guid: 32b1d86ec0e564d4a8e77e11d875716f, type: 3}
+  Extinguisher: {fileID: 9036686856971803385, guid: cdbb4b13114ecbd479fa7333c1d68f5f, type: 3}
+  Hose: {fileID: 8260674253345655193, guid: 71a038bb1a7002d4eb071cec188536a7, type: 3}
+  ThermalCamera: {fileID: 2508346964628863023, guid: 9afab2f895fdc9349b13f24b31229724, type: 3}
+  BreathingApparatus: {fileID: 4740482707937314677, guid: d1c6d362c07ef8c4e9ace2dfef378956, type: 3}
+  Civilian: {fileID: 5116001310317152459, guid: 3ba9dca44a1a414489ffca3a5c555c93, type: 3}
+  Firefighter: {fileID: 3287733733916657454, guid: 15f4a7746f8fcc94287a7ee3f20a230c, type: 3}
+  GloveLeft: {fileID: 4878874185012767133, guid: fa6c7caaa825229479636c28f57f3597, type: 3}
+  GloveRight: {fileID: 2970026328021407573, guid: f34d694d93f436841b22aea7eeb29e2f, type: 3}

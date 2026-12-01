@@ -1,0 +1,772 @@
+{
+  "package": "All VR assets and latest staircase-start levels",
+  "glb_counts": {
+    "01_fire_rescue": 5,
+    "02_firefighter_equipment": 5,
+    "03_blockout_kit": 12,
+    "04_location_props": 17,
+    "05_latest_levels": 4
+  },
+  "files": [
+    {
+      "path": "01_fire_rescue/01_fire/01_fire.glb",
+      "bytes": 63212,
+      "sha256": "f4ea3ae5b82360b573c0215281aae50ec67ed96221c289c89a54ec4ce760dc56"
+    },
+    {
+      "path": "01_fire_rescue/01_fire/01_fire.obj",
+      "bytes": 24103,
+      "sha256": "752e6bd93486222c9bb6a702608f3aac4e99a1f6ae060b97ee88316fd2301f7b"
+    },
+    {
+      "path": "01_fire_rescue/01_fire/materials.mtl",
+      "bytes": 709,
+      "sha256": "0d4f7c6eeca6d6c447d0bc72308f376d18d2109b55347c042a07294b33e57a64"
+    },
+    {
+      "path": "01_fire_rescue/02_fire_extinguisher/02_fire_extinguisher.glb",
+      "bytes": 140084,
+      "sha256": "f75d1aa82beaa51e228ffe8f8b231f67c89ad34597d791296879e98ff342e4af"
+    },
+    {
+      "path": "01_fire_rescue/02_fire_extinguisher/02_fire_extinguisher.obj",
+      "bytes": 55489,
+      "sha256": "dac632d650d20e56735ae0ba974e24017d50d222c70d8b429a3527ec24041660"
+    },
+    {
+      "path": "01_fire_rescue/02_fire_extinguisher/materials.mtl",
+      "bytes": 709,
+      "sha256": "0d4f7c6eeca6d6c447d0bc72308f376d18d2109b55347c042a07294b33e57a64"
+    },
+    {
+      "path": "01_fire_rescue/03_fire_hose/03_fire_hose.glb",
+      "bytes": 456728,
+      "sha256": "73236dd901d924c66093268865faf9f733ebc70fcc66c797f0875f35707fb837"
+    },
+    {
+      "path": "01_fire_rescue/03_fire_hose/03_fire_hose.obj",
+      "bytes": 203222,
+      "sha256": "d2964a978e75a23eb18cb78dfb1f26726b7efbcabf06c1ba7b45abad2feb4a4a"
+    },
+    {
+      "path": "01_fire_rescue/03_fire_hose/materials.mtl",
+      "bytes": 709,
+      "sha256": "0d4f7c6eeca6d6c447d0bc72308f376d18d2109b55347c042a07294b33e57a64"
+    },
+    {
+      "path": "01_fire_rescue/04_thermal_camera/04_thermal_camera.glb",
+      "bytes": 254392,
+      "sha256": "d87d0370d900180364dbe928fc7d0d44d9413325d433902db353761ce6be78d0"
+    },
+    {
+      "path": "01_fire_rescue/04_thermal_camera/04_thermal_camera.obj",
+      "bytes": 88306,
+      "sha256": "bd60f6553dbb158e3bc55d2633638dccbdae1f161f31c4ce41d6cdd86023e0b9"
+    },
+    {
+      "path": "01_fire_rescue/04_thermal_camera/materials.mtl",
+      "bytes": 709,
+      "sha256": "0d4f7c6eeca6d6c447d0bc72308f376d18d2109b55347c042a07294b33e57a64"
+    },
+    {
+      "path": "01_fire_rescue/05_breathing_apparatus/05_breathing_apparatus.glb",
+      "bytes": 265112,
+      "sha256": "d50976bfdf88a57cd9e180b918f5ab3e7257da27c111fd45a8161fc9d6e134b6"
+    },
+    {
+      "path": "01_fire_rescue/05_breathing_apparatus/05_breathing_apparatus.obj",
+      "bytes": 112789,
+      "sha256": "2eca88594f9ba040784b2a5cb6a802581f4c741968d1a06263500c7cb4f3f127"
+    },
+    {
+      "path": "01_fire_rescue/05_breathing_apparatus/materials.mtl",
+      "bytes": 709,
+      "sha256": "0d4f7c6eeca6d6c447d0bc72308f376d18d2109b55347c042a07294b33e57a64"
+    },
+    {
+      "path": "01_fire_rescue/preview.png",
+      "bytes": 47834,
+      "sha256": "d7bdb6ba3ada37f2a3c0c6b543ce9b84396ba1866da5946889237aa8253a22d0"
+    },
+    {
+      "path": "01_fire_rescue/README.txt",
+      "bytes": 1834,
+      "sha256": "ff454434aaff3e5f899d261e0be90e7b52584068a4cf55907bdcee4a44820130"
+    },
+    {
+      "path": "02_firefighter_equipment/01_helmet/01_helmet.glb",
+      "bytes": 166444,
+      "sha256": "3e2380033ca15bc3ff626d761a8a5aebe4a33bba96c4946bfb6f83eb5cbe3ee1"
+    },
+    {
+      "path": "02_firefighter_equipment/01_helmet/01_helmet.obj",
+      "bytes": 69143,
+      "sha256": "4961915e19a0a68ced640f768a6e5f708fa29135d7d9111c94f5b93ae084c29d"
+    },
+    {
+      "path": "02_firefighter_equipment/01_helmet/materials.mtl",
+      "bytes": 992,
+      "sha256": "83ab6495f86b772adabf42da9cb8a4c43de080c76c7239958207764dcf5b42fe"
+    },
+    {
+      "path": "02_firefighter_equipment/02_firefighter_suit/02_firefighter_suit.glb",
+      "bytes": 125096,
+      "sha256": "746df998899e22cbc9ad085e42643eecc8e0845941269f4afe8573a8e420db1a"
+    },
+    {
+      "path": "02_firefighter_equipment/02_firefighter_suit/02_firefighter_suit.obj",
+      "bytes": 46167,
+      "sha256": "d4b38d87442a0e429c4af0bea30dfe2c4938b75b1202e69a2c32fa7d55d63154"
+    },
+    {
+      "path": "02_firefighter_equipment/02_firefighter_suit/materials.mtl",
+      "bytes": 992,
+      "sha256": "83ab6495f86b772adabf42da9cb8a4c43de080c76c7239958207764dcf5b42fe"
+    },
+    {
+      "path": "02_firefighter_equipment/03_gloves_pair/03_gloves_pair.glb",
+      "bytes": 353252,
+      "sha256": "7367f160a0f80a2a48241d924e57a1443f183e39f956ab942f09c86a2937af5b"
+    },
+    {
+      "path": "02_firefighter_equipment/03_gloves_pair/03_gloves_pair.obj",
+      "bytes": 156225,
+      "sha256": "936345c6ea0b6bb5d1c066654c57d27592c1e791f1efa6d37512706cf5e35642"
+    },
+    {
+      "path": "02_firefighter_equipment/03_gloves_pair/materials.mtl",
+      "bytes": 992,
+      "sha256": "83ab6495f86b772adabf42da9cb8a4c43de080c76c7239958207764dcf5b42fe"
+    },
+    {
+      "path": "02_firefighter_equipment/04_simple_person/04_simple_person.glb",
+      "bytes": 629040,
+      "sha256": "d8b910f0121da97bdcc0f25cf09691dac2a6d2d461afe896dbf282764c27cb32"
+    },
+    {
+      "path": "02_firefighter_equipment/04_simple_person/04_simple_person.obj",
+      "bytes": 286417,
+      "sha256": "9371ad7e49936f62d1936f582c0bd795f40805cbbb3d0b1d97c568736d4bd2d1"
+    },
+    {
+      "path": "02_firefighter_equipment/04_simple_person/materials.mtl",
+      "bytes": 992,
+      "sha256": "83ab6495f86b772adabf42da9cb8a4c43de080c76c7239958207764dcf5b42fe"
+    },
+    {
+      "path": "02_firefighter_equipment/05_assembled_firefighter/05_assembled_firefighter.glb",
+      "bytes": 858872,
+      "sha256": "508b3ecb49c5be5431e41dc54adca0b5714fa5b3f59bfa7b4be98a7002fc67d9"
+    },
+    {
+      "path": "02_firefighter_equipment/05_assembled_firefighter/05_assembled_firefighter.obj",
+      "bytes": 386432,
+      "sha256": "968856912cba06914948066da29f46e1fe2b8906ffa61f217368fd52730ae4a7"
+    },
+    {
+      "path": "02_firefighter_equipment/05_assembled_firefighter/materials.mtl",
+      "bytes": 992,
+      "sha256": "83ab6495f86b772adabf42da9cb8a4c43de080c76c7239958207764dcf5b42fe"
+    },
+    {
+      "path": "02_firefighter_equipment/preview.png",
+      "bytes": 44483,
+      "sha256": "305cd4e9f25b1c632e99568afbaff93f5c505bce9edf6b63b16e7957848dc358"
+    },
+    {
+      "path": "02_firefighter_equipment/README.txt",
+      "bytes": 2162,
+      "sha256": "f2ee48c64bff7a3e8398aa8db5cc644a06b0c4106b72edbf3b6a76176f73a415"
+    },
+    {
+      "path": "03_blockout_kit/01_wall_3m/01_wall_3m.glb",
+      "bytes": 3776,
+      "sha256": "6859153111ae38a9f3a1836f16e704e02d40a0c3b7e7b0f1d2d4473bfed32ba7"
+    },
+    {
+      "path": "03_blockout_kit/01_wall_3m/01_wall_3m.obj",
+      "bytes": 399,
+      "sha256": "f18c8ed306fbc143e77de6901fdc7a6d832a4ae08eddfcfc32d77ba19113f8ab"
+    },
+    {
+      "path": "03_blockout_kit/01_wall_3m/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/02_wall_doorway_3m/02_wall_doorway_3m.glb",
+      "bytes": 6428,
+      "sha256": "f12559dd219c88b0c5d383662b5f5366978b511e250f01a585db08546d7adadb"
+    },
+    {
+      "path": "03_blockout_kit/02_wall_doorway_3m/02_wall_doorway_3m.obj",
+      "bytes": 1204,
+      "sha256": "04a6764505b6df3a3e3592a5b3a4118d6f32dc969a847ecc6ada6b3acc9d4c86"
+    },
+    {
+      "path": "03_blockout_kit/02_wall_doorway_3m/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/03_wall_window_3m/03_wall_window_3m.glb",
+      "bytes": 7760,
+      "sha256": "58cc78706c8e9d454ee73e5f4d743e3668972e3f206ed7f76b20836bf923483b"
+    },
+    {
+      "path": "03_blockout_kit/03_wall_window_3m/03_wall_window_3m.obj",
+      "bytes": 1604,
+      "sha256": "c1a1f35eff7c1b6cf2a4d469d3670988cf28475e8c26a6367a7df1439477f7fc"
+    },
+    {
+      "path": "03_blockout_kit/03_wall_window_3m/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/04_floor_3x3m/04_floor_3x3m.glb",
+      "bytes": 3780,
+      "sha256": "813cb1eefe7d9008c6d1f81ca4be760b3670c85bc2cbad690ff2a0c82504bc66"
+    },
+    {
+      "path": "03_blockout_kit/04_floor_3x3m/04_floor_3x3m.obj",
+      "bytes": 403,
+      "sha256": "d053a5418da348f905c965658c9659d7c134747b4a7aaf5920c7e1e9f725e727"
+    },
+    {
+      "path": "03_blockout_kit/04_floor_3x3m/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/05_ceiling_3x3m/05_ceiling_3x3m.glb",
+      "bytes": 3780,
+      "sha256": "47eb7b1b8e75cae27e42295fdc84cac5897b6dfb2072e81556606030f31a1620"
+    },
+    {
+      "path": "03_blockout_kit/05_ceiling_3x3m/05_ceiling_3x3m.obj",
+      "bytes": 403,
+      "sha256": "6e0a6d0567faef624c3f6cede050f8e4b4ebbbda7499ec8440ea5caad6d0f2ef"
+    },
+    {
+      "path": "03_blockout_kit/05_ceiling_3x3m/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/06_table/06_table.glb",
+      "bytes": 9060,
+      "sha256": "638ca60b2b58c9dfe144ab409b1ac1b6cba7dfdb6a2bf3f213cff9a26d52165e"
+    },
+    {
+      "path": "03_blockout_kit/06_table/06_table.obj",
+      "bytes": 2020,
+      "sha256": "4e4760a803df81157d408dccfee5b9edf2868a61fcc5f04a1d02822d42cfa1a9"
+    },
+    {
+      "path": "03_blockout_kit/06_table/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/07_chair/07_chair.glb",
+      "bytes": 10348,
+      "sha256": "3c07fe15dbf9f974619ce45d9e50e85dd544b52e09346ae5188959f3bda3dca9"
+    },
+    {
+      "path": "03_blockout_kit/07_chair/07_chair.obj",
+      "bytes": 2421,
+      "sha256": "2eb4e07c416065c5ec4f426c35892998db1723f0226eeac5017cad346413b7f6"
+    },
+    {
+      "path": "03_blockout_kit/07_chair/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/08_sofa/08_sofa.glb",
+      "bytes": 17128,
+      "sha256": "fece250c8e8efec2c03d7054845d11ad3a1705d8c221f11d031fb66d9d335a78"
+    },
+    {
+      "path": "03_blockout_kit/08_sofa/08_sofa.obj",
+      "bytes": 4478,
+      "sha256": "3d99940819c67753999591e9929f3d5cf5585e9f7d37313c3f1cafb2df7400b5"
+    },
+    {
+      "path": "03_blockout_kit/08_sofa/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/09_bed/09_bed.glb",
+      "bytes": 15784,
+      "sha256": "9e735651934e212de30d609a20fe618429f7d68d137e5e0e49d4a58c3d5df4b9"
+    },
+    {
+      "path": "03_blockout_kit/09_bed/09_bed.obj",
+      "bytes": 4042,
+      "sha256": "a28979a5df4e32573aae1896cb93ab1b6eb7ae5bfb02c3381d0c7d1ba2e952dd"
+    },
+    {
+      "path": "03_blockout_kit/09_bed/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/10_wardrobe/10_wardrobe.glb",
+      "bytes": 10452,
+      "sha256": "ba54913470df6ad67d21516be8af80d5e2d63a5b9cf10f232abcba4b5ad796d6"
+    },
+    {
+      "path": "03_blockout_kit/10_wardrobe/10_wardrobe.obj",
+      "bytes": 2445,
+      "sha256": "ab2be8d29a0d6a14adf9e717cedb371d944cd7606c4633328be9505d3836c2f9"
+    },
+    {
+      "path": "03_blockout_kit/10_wardrobe/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/11_shelving/11_shelving.glb",
+      "bytes": 12916,
+      "sha256": "139d99dec57ab275a0b62bc076671dd41df2a6e68247d70d6a247aeb50e6b988"
+    },
+    {
+      "path": "03_blockout_kit/11_shelving/11_shelving.obj",
+      "bytes": 3235,
+      "sha256": "013e76f8a8891ff46399377d3f8eeec0d180eb753ae85f85157eb1fd3b982e4f"
+    },
+    {
+      "path": "03_blockout_kit/11_shelving/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/12_example_room/12_example_room.glb",
+      "bytes": 83184,
+      "sha256": "a13e251c7612ceb8b33c9c8d93505f76ef1fd1b3e81cf302959c6fd2ebb67193"
+    },
+    {
+      "path": "03_blockout_kit/12_example_room/12_example_room.obj",
+      "bytes": 25632,
+      "sha256": "b9d916e5f85ea4b4b92f912c0d0bc99ac5189496dd37cfbaf05deef2253e2f98"
+    },
+    {
+      "path": "03_blockout_kit/12_example_room/materials.mtl",
+      "bytes": 1120,
+      "sha256": "57bd725190f9c257b5cf7dcbac197ab05f53a28421d6e03d993ed37fc993af61"
+    },
+    {
+      "path": "03_blockout_kit/architecture_preview.png",
+      "bytes": 16490,
+      "sha256": "6bd3aadf465d9d1df9b59887912a9521407797ce589d1259d6ac5b27d1adfe4e"
+    },
+    {
+      "path": "03_blockout_kit/example_room_preview.png",
+      "bytes": 24221,
+      "sha256": "fd2ebae3671ff7ce10d6c26a09006502009712e1787f484f0c33967230c95e3b"
+    },
+    {
+      "path": "03_blockout_kit/furniture_preview.png",
+      "bytes": 25226,
+      "sha256": "67cb5d02bfd0ed47026bfef13988424ccd83cfdce2c0565a832a532852c87ee4"
+    },
+    {
+      "path": "03_blockout_kit/README.txt",
+      "bytes": 3774,
+      "sha256": "22b85909b68335e3985c852c6821b4389bb397e11ae802c52c10af4f93f665d4"
+    },
+    {
+      "path": "04_location_props/01_stair_landing/01_stair_landing.glb",
+      "bytes": 105060,
+      "sha256": "1e3db70aa098a52aa65f6044b562f254173d5beeaef6f89a66d93e6100c9d7e1"
+    },
+    {
+      "path": "04_location_props/01_stair_landing/01_stair_landing.obj",
+      "bytes": 36260,
+      "sha256": "bb5a29284b8ac946163023291df25f45bb53df641136300d17f7fabeb0521739"
+    },
+    {
+      "path": "04_location_props/01_stair_landing/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/02_television/02_television.glb",
+      "bytes": 22456,
+      "sha256": "6541636631996b694edd6aa085750dbcbfb1f5a0e6e1b780c790f420bddcc26f"
+    },
+    {
+      "path": "04_location_props/02_television/02_television.obj",
+      "bytes": 6528,
+      "sha256": "ff936ad1e18e14b97f26477ee63fa16b8de9a673c2129066ee424ac18a517b24"
+    },
+    {
+      "path": "04_location_props/02_television/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/03_refrigerator/03_refrigerator.glb",
+      "bytes": 17252,
+      "sha256": "58f00d60ac246f0a4ace8b9141276765ad93d6f322351fdb95213bbf386ec7df"
+    },
+    {
+      "path": "04_location_props/03_refrigerator/03_refrigerator.obj",
+      "bytes": 4496,
+      "sha256": "d2b2fe533d0d4f9ef1833e106fad9fcafca74c716fb2f43b4370b2f499489962"
+    },
+    {
+      "path": "04_location_props/03_refrigerator/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/04_metal_rack/04_metal_rack.glb",
+      "bytes": 19020,
+      "sha256": "eeeddc5f18cf30c32f2d7667a31396a0f1eafa0c403a9ac1af6137aec8720e1b"
+    },
+    {
+      "path": "04_location_props/04_metal_rack/04_metal_rack.obj",
+      "bytes": 5146,
+      "sha256": "85d0d1b605b65ed7ee0e4ed96c4675b8d87ec77c96568cd9ca414a4f4094a9a6"
+    },
+    {
+      "path": "04_location_props/04_metal_rack/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/05_wall_shelves/05_wall_shelves.glb",
+      "bytes": 24952,
+      "sha256": "cba8118b6186513ffa7e8ad72063d05d1fdfbf01752050f61a96f92c1cfa33d9"
+    },
+    {
+      "path": "04_location_props/05_wall_shelves/05_wall_shelves.obj",
+      "bytes": 7351,
+      "sha256": "3157203aa5df2de7192ddfb3b716ff4229e18a3dae9e4a7935d738d5394fdee9"
+    },
+    {
+      "path": "04_location_props/05_wall_shelves/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/06_detergent_bottle/06_detergent_bottle.glb",
+      "bytes": 26468,
+      "sha256": "ffa0d0ef2af9989081ae67e249368c63e62c2b55f52710077a00000a1d71ac14"
+    },
+    {
+      "path": "04_location_props/06_detergent_bottle/06_detergent_bottle.obj",
+      "bytes": 9030,
+      "sha256": "bf9ba62f23ac6f01663f70daa3f7e378401888571be3c680dc53eb1b0f7edb3a"
+    },
+    {
+      "path": "04_location_props/06_detergent_bottle/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/07_spray_bottle/07_spray_bottle.glb",
+      "bytes": 30384,
+      "sha256": "52fdd0455626d98b7a93c62740f535823779c21606446fbb7d53fda5dd6d0aef"
+    },
+    {
+      "path": "04_location_props/07_spray_bottle/07_spray_bottle.obj",
+      "bytes": 10378,
+      "sha256": "ab69418bb93367e5efe3cf76678b34495dbdb4133dcfaae71d58487c493c9263"
+    },
+    {
+      "path": "04_location_props/07_spray_bottle/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/08_cleaner_jug/08_cleaner_jug.glb",
+      "bytes": 26896,
+      "sha256": "7126b62938133d76ca50cebe9ed5749d487ab1e2bc3e0d1f0d5410e0dffa92b7"
+    },
+    {
+      "path": "04_location_props/08_cleaner_jug/08_cleaner_jug.obj",
+      "bytes": 8809,
+      "sha256": "0d7637932afbcfcf479918e01994eb32fbfb672e321fb850c0b1f937d78f6cad"
+    },
+    {
+      "path": "04_location_props/08_cleaner_jug/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/09_tools_set/09_tools_set.glb",
+      "bytes": 81992,
+      "sha256": "d23dad1c7a79e93f725176633be9db1456c5899b00186809c7642062b68b0b2f"
+    },
+    {
+      "path": "04_location_props/09_tools_set/09_tools_set.obj",
+      "bytes": 31131,
+      "sha256": "772603aaf15098e68207ff4515b5adb5a8440970f27282c0baadb67bce07f5c3"
+    },
+    {
+      "path": "04_location_props/09_tools_set/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/10_cardboard_boxes/10_cardboard_boxes.glb",
+      "bytes": 18564,
+      "sha256": "b3bf3d5d7034d3156512aaacf0b11048d633ecfbc07b6ec90c7282f6f8dac5a8"
+    },
+    {
+      "path": "04_location_props/10_cardboard_boxes/10_cardboard_boxes.obj",
+      "bytes": 4915,
+      "sha256": "d1ae549fabd27047287ae61712cb2038bd7ddb411c2167caa84afa2e0665fd66"
+    },
+    {
+      "path": "04_location_props/10_cardboard_boxes/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/11_electrical_panel/11_electrical_panel.glb",
+      "bytes": 46964,
+      "sha256": "c849482cbbcd5cd2a167fb4bfdd260a3828823de1959312bca9a47171d7f8533"
+    },
+    {
+      "path": "04_location_props/11_electrical_panel/11_electrical_panel.obj",
+      "bytes": 14490,
+      "sha256": "e87b78055762e50dc21dd01c69a27f7ca2fe55d141cdab9eb46fa9c71c556b51"
+    },
+    {
+      "path": "04_location_props/11_electrical_panel/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/12_floor_puddle/12_floor_puddle.glb",
+      "bytes": 10772,
+      "sha256": "0fe6d7c54905833104b72c5dbc0665571e42f7fdd1cd33e2a8ae9c26e162e2ca"
+    },
+    {
+      "path": "04_location_props/12_floor_puddle/12_floor_puddle.obj",
+      "bytes": 3491,
+      "sha256": "a90d251d51ecba02cc7b46e73bdc9e65823fd11c09ebb6285dd55ea4ea9776bb"
+    },
+    {
+      "path": "04_location_props/12_floor_puddle/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/13_jerrycan/13_jerrycan.glb",
+      "bytes": 37212,
+      "sha256": "a0df09b1999e3c1792ac68b7b11a876af0c8744342081a57d1369588b4c50913"
+    },
+    {
+      "path": "04_location_props/13_jerrycan/13_jerrycan.obj",
+      "bytes": 12644,
+      "sha256": "78b349ec3229c5680e17983aaf70c06bcad4792c0f80244c75d126981aea7df2"
+    },
+    {
+      "path": "04_location_props/13_jerrycan/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/14_liquid_barrel/14_liquid_barrel.glb",
+      "bytes": 228996,
+      "sha256": "cf78696fc65e6dbf190916c8ec2037d9064ca9b9bdf8a824dd9053e0bd3eac8c"
+    },
+    {
+      "path": "04_location_props/14_liquid_barrel/14_liquid_barrel.obj",
+      "bytes": 98581,
+      "sha256": "7f98d6c835a622712b0396d3fc38c6006a7e07eb06527a6814bfb172da3904e1"
+    },
+    {
+      "path": "04_location_props/14_liquid_barrel/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/15_hammer/15_hammer.glb",
+      "bytes": 16884,
+      "sha256": "b8736bbac04e84bb51019cd112875d3e3ad794d147ada9a7fe4ec25ea1f0478c"
+    },
+    {
+      "path": "04_location_props/15_hammer/15_hammer.obj",
+      "bytes": 4854,
+      "sha256": "6234252b945c399002db7adc50eea1fc646ea019b973d30dc49cc54790dd3c0c"
+    },
+    {
+      "path": "04_location_props/15_hammer/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/16_screwdriver/16_screwdriver.glb",
+      "bytes": 11912,
+      "sha256": "6561cd5d1b992d8484e7562c143226b04a4cad0d244fffc6737639c1ec824bd4"
+    },
+    {
+      "path": "04_location_props/16_screwdriver/16_screwdriver.obj",
+      "bytes": 3157,
+      "sha256": "180e52c0bb59a8159682849356259a5d27a0003ca790468221426a4de4269ae6"
+    },
+    {
+      "path": "04_location_props/16_screwdriver/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/17_wrench/17_wrench.glb",
+      "bytes": 58248,
+      "sha256": "665f21519e69eadda9b1c00986fb3bdc969571965af2795e7205472a77a788f3"
+    },
+    {
+      "path": "04_location_props/17_wrench/17_wrench.obj",
+      "bytes": 22395,
+      "sha256": "aee08e4d8a94ecbb79f81294a63509df4702b84fc826c8f71a172969e376817b"
+    },
+    {
+      "path": "04_location_props/17_wrench/materials.mtl",
+      "bytes": 1228,
+      "sha256": "17f443ad03c64851c5bbda8ca2d247c1fe0c2b49711a0822631fb43aa85ad992"
+    },
+    {
+      "path": "04_location_props/preview.png",
+      "bytes": 55033,
+      "sha256": "e6871ba8eee1c09feab1a4ef52945e95146f66a455032e3edb2d59ae926b3739"
+    },
+    {
+      "path": "04_location_props/README.txt",
+      "bytes": 3945,
+      "sha256": "9516588a9bd7aec71ca4462f063b216ad55af0536ad1685cc15cfe3d80f7b78b"
+    },
+    {
+      "path": "04_location_props/stair_landing_preview.png",
+      "bytes": 21320,
+      "sha256": "d1afd83c18d4c0fb5cf2c752046ab49f9edfe272fcdd460e27536d9fb286c04e"
+    },
+    {
+      "path": "05_latest_levels/01_A_wood/01_A_wood.glb",
+      "bytes": 3531920,
+      "sha256": "64d0b27a663e2ba474acea4f38c6a1761544a68245f46962c94c5bda9762ce19"
+    },
+    {
+      "path": "05_latest_levels/01_A_wood/01_A_wood.obj",
+      "bytes": 1599837,
+      "sha256": "44c2018fb2a171d91fcc02ac0bf7a7f0534994a98456648eb5d310ad6923dc9b"
+    },
+    {
+      "path": "05_latest_levels/01_A_wood/materials.mtl",
+      "bytes": 2507,
+      "sha256": "6362ed344d39e0cec099ce9445ea87bcdfcd72e87dbad5c452a057e6eda79543"
+    },
+    {
+      "path": "05_latest_levels/01_A_wood/scenario.json",
+      "bytes": 28503,
+      "sha256": "910134d0c1a43423aa557ff57a00a8fc53510ca59657971494bed134b6a413c1"
+    },
+    {
+      "path": "05_latest_levels/01_A_wood_preview.png",
+      "bytes": 32398,
+      "sha256": "3befd43edf5a6a9e21aebe7d00da432ac7d1027ae442023d44190797279296c9"
+    },
+    {
+      "path": "05_latest_levels/02_B_spill/02_B_spill.glb",
+      "bytes": 3540184,
+      "sha256": "d27fd916c8c96e97e80d13e2b6bb438dc1a00ca9280ee233bc265104ad4f1064"
+    },
+    {
+      "path": "05_latest_levels/02_B_spill/02_B_spill.obj",
+      "bytes": 1604606,
+      "sha256": "304f62adf6552724fe6c0ba2a5fb7167dffd0257e8acdc69b3cd209d8c779992"
+    },
+    {
+      "path": "05_latest_levels/02_B_spill/materials.mtl",
+      "bytes": 2507,
+      "sha256": "6362ed344d39e0cec099ce9445ea87bcdfcd72e87dbad5c452a057e6eda79543"
+    },
+    {
+      "path": "05_latest_levels/02_B_spill/scenario.json",
+      "bytes": 28758,
+      "sha256": "cb34e6c52e6cd34caac55d18852acbe8f97d4e758cea4dd599ccab2e9e69c5e4"
+    },
+    {
+      "path": "05_latest_levels/02_B_spill_preview.png",
+      "bytes": 31876,
+      "sha256": "b0d7df66831eee864ad7b1d35ff1e9e43f8a1090c1264a9c7f438c2dc21f0724"
+    },
+    {
+      "path": "05_latest_levels/03_E_live/03_E_live.glb",
+      "bytes": 3531920,
+      "sha256": "077426a2b2ea9e48f9db6ee7bd1893fd7fef142e488af27ca3a39023e9934c27"
+    },
+    {
+      "path": "05_latest_levels/03_E_live/03_E_live.obj",
+      "bytes": 1599837,
+      "sha256": "ffa517029c11acb97fb98b800ddb8d951239dcde7c8308a8ab794219dee87956"
+    },
+    {
+      "path": "05_latest_levels/03_E_live/materials.mtl",
+      "bytes": 2507,
+      "sha256": "6362ed344d39e0cec099ce9445ea87bcdfcd72e87dbad5c452a057e6eda79543"
+    },
+    {
+      "path": "05_latest_levels/03_E_live/scenario.json",
+      "bytes": 28660,
+      "sha256": "c96bc1a4402d496bd39c3b947e028fc34673f5d29c7baae45fbc5685c11fa6d4"
+    },
+    {
+      "path": "05_latest_levels/03_E_live_preview.png",
+      "bytes": 31455,
+      "sha256": "bbef30d18d4e977e8ca29a34bb9b4555615d6a4f910c989486b4eef942305443"
+    },
+    {
+      "path": "05_latest_levels/04_panel_isolated/04_panel_isolated.glb",
+      "bytes": 3531928,
+      "sha256": "6708bad14604703efbec35e240ee07acddd928cd904a929d4b2b43a692e6d11d"
+    },
+    {
+      "path": "05_latest_levels/04_panel_isolated/04_panel_isolated.obj",
+      "bytes": 1599845,
+      "sha256": "8caad7fbaef685de9f2e92d8291edc6bc62d19e2494eef78b426fbbfb4a02166"
+    },
+    {
+      "path": "05_latest_levels/04_panel_isolated/materials.mtl",
+      "bytes": 2507,
+      "sha256": "6362ed344d39e0cec099ce9445ea87bcdfcd72e87dbad5c452a057e6eda79543"
+    },
+    {
+      "path": "05_latest_levels/04_panel_isolated/scenario.json",
+      "bytes": 28706,
+      "sha256": "ba15340fe9ca7d6f0ebde3199c51730eb1d987f2e38021ced1d7ee4631ec2d86"
+    },
+    {
+      "path": "05_latest_levels/04_panel_isolated_preview.png",
+      "bytes": 31455,
+      "sha256": "bbef30d18d4e977e8ca29a34bb9b4555615d6a4f910c989486b4eef942305443"
+    },
+    {
+      "path": "05_latest_levels/level_plan.svg",
+      "bytes": 6081,
+      "sha256": "b0e6e842d57363a15515c425b01ab11d0319aa28f5e7faac059d9fda9147b8c8"
+    },
+    {
+      "path": "05_latest_levels/README.txt",
+      "bytes": 8650,
+      "sha256": "f7c5e8b1d3df136a3e0952e19c807c09c54b1fbd055ee32a21af828fd9e08404"
+    },
+    {
+      "path": "05_latest_levels/stair_start_closeup.png",
+      "bytes": 35039,
+      "sha256": "01d23d9b4c8da25f62ec344a03f530093ebf89f2d0ca6108c49b28b4990e776f"
+    },
+    {
+      "path": "START_HERE.txt",
+      "bytes": 3027,
+      "sha256": "57db0e1ad1fa6c30bb11dcc0e18dc102b340d4e2d1072e443e06bc9347864177"
+    }
+  ]
+}

@@ -1,0 +1,861 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &-8576183305582142740
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: bedding
+  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EnvironmentReflections: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _Metallic: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _Smoothness: 0.52
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 0.865042, g: 0.880825, b: 0.83786047, a: 1}
+    - _Color: {r: 0.865042, g: 0.880825, b: 0.83786047, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &-6010368851804597635
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: white
+  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EnvironmentReflections: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _Metallic: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _Smoothness: 0.52
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 0.94999737, g: 0.9639762, b: 0.9593465, a: 1}
+    - _Color: {r: 0.94999737, g: 0.9639762, b: 0.9593465, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!43 &4300000
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Bed
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 72
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 72
+    localAABB:
+      m_Center: {x: 0, y: 0.61499995, z: 0}
+      m_Extent: {x: 0.8, y: 0.43999997, z: 1.05}
+  - serializedVersion: 2
+    firstByte: 144
+    indexCount: 36
+    topology: 0
+    baseVertex: 0
+    firstVertex: 72
+    vertexCount: 36
+    localAABB:
+      m_Center: {x: 0, y: 0.47, z: 0.014999986}
+      m_Extent: {x: 0.75, y: 0.095, z: 1}
+  - serializedVersion: 2
+    firstByte: 216
+    indexCount: 36
+    topology: 0
+    baseVertex: 0
+    firstVertex: 108
+    vertexCount: 36
+    localAABB:
+      m_Center: {x: 0, y: 0.578, z: 0.3}
+      m_Extent: {x: 0.755, y: 0.012499988, z: 0.675}
+  - serializedVersion: 2
+    firstByte: 288
+    indexCount: 72
+    topology: 0
+    baseVertex: 0
+    firstVertex: 144
+    vertexCount: 72
+    localAABB:
+      m_Center: {x: 0, y: 0.615, z: -0.67}
+      m_Extent: {x: 0.685, y: 0.050000012, z: 0.19000001}
+  - serializedVersion: 2
+    firstByte: 432
+    indexCount: 144
+    topology: 0
+    baseVertex: 0
+    firstVertex: 216
+    vertexCount: 144
+    localAABB:
+      m_Center: {x: 0, y: 0.0875, z: 0}
+      m_Extent: {x: 0.71, y: 0.0875, z: 0.94}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 0
+  m_KeepIndices: 0
+  m_IndexFormat: 0
+  m_IndexBuffer: 00000200010003000500040006000800070009000b000a000c000e000d000f001100100012001400130015001700160018001a0019001b001d001c001e0020001f002100230022002400260025002700290028002a002c002b002d002f002e0030003200310033003500340036003800370039003b003a003c003e003d003f004100400042004400430045004700460048004a0049004b004d004c004e0050004f005100530052005400560055005700590058005a005c005b005d005f005e0060006200610063006500640066006800670069006b006a006c006e006d006f007100700072007400730075007700760078007a0079007b007d007c007e0080007f008100830082008400860085008700890088008a008c008b008d008f008e0090009200910093009500940096009800970099009b009a009c009e009d009f00a100a000a200a400a300a500a700a600a800aa00a900ab00ad00ac00ae00b000af00b100b300b200b400b600b500b700b900b800ba00bc00bb00bd00bf00be00c000c200c100c300c500c400c600c800c700c900cb00ca00cc00ce00cd00cf00d100d000d200d400d300d500d700d600d800da00d900db00dd00dc00de00e000df00e100e300e200e400e600e500e700e900e800ea00ec00eb00ed00ef00ee00f000f200f100f300f500f400f600f800f700f900fb00fa00fc00fe00fd00ff000101000102010401030105010701060108010a0109010b010d010c010e0110010f011101130112011401160115011701190118011a011c011b011d011f011e0120012201210123012501240126012801270129012b012a012c012e012d012f013101300132013401330135013701360138013a0139013b013d013c013e0140013f014101430142014401460145014701490148014a014c014b014d014f014e0150015201510153015501540156015801570159015b015a015c015e015d015f0161016001620164016301650167016601y
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 360
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 8640
+    _typelessdata: cdcc4c3f3333333e6666863f00000080000080bf00000080cdcc4cbf3333333e666686bf00000080000080bf00000080cdcc4cbf3333333e6666863f00000080000080bf00000080cdcc4c3f3333333e6666863f00000080000080bf00000080cdcc4c3f3333333e666686bf00000080000080bf00000080cdcc4cbf3333333e666686bf00000080000080bf00000080cdcc4c3f0000c03e6666863f000000800000803f00000080cdcc4cbf0000c03e6666863f000000800000803f00000080cdcc4cbf0000c03e666686bf000000800000803f00000080cdcc4c3f0000c03e6666863f000000800000803f00000080cdcc4cbf0000c03e666686bf000000800000803f00000080cdcc4c3f0000c03e666686bf000000800000803f00000080cdcc4c3f3333333e6666863f00000080000000000000803fcdcc4cbf3333333e6666863f00000080000000000000803fcdcc4cbf0000c03e6666863f00000080000000000000803fcdcc4c3f3333333e6666863f00000080000000000000803fcdcc4cbf0000c03e6666863f00000080000000000000803fcdcc4c3f0000c03e6666863f00000080000000000000803fcdcc4cbf3333333e6666863f000080bf0000000000000080cdcc4cbf3333333e666686bf000080bf0000000000000080cdcc4cbf0000c03e666686bf000080bf0000000000000080cdcc4cbf3333333e6666863f000080bf0000000000000080cdcc4cbf0000c03e666686bf000080bf0000000000000080cdcc4cbf0000c03e6666863f000080bf0000000000000080cdcc4cbf3333333e666686bf0000008000000000000080bfcdcc4c3f3333333e666686bf0000008000000000000080bfcdcc4c3f0000c03e666686bf0000008000000000000080bfcdcc4cbf3333333e666686bf0000008000000080000080bfcdcc4c3f0000c03e666686bf0000008000000080000080bfcdcc4cbf0000c03e666686bf0000008000000080000080bfcdcc4c3f3333333e666686bf0000803f0000000000000080cdcc4c3f3333333e6666863f0000803f0000000000000080cdcc4c3f0000c03e6666863f0000803f0000000000000080cdcc4c3f3333333e666686bf0000803f0000000000000080cdcc4c3f0000c03e6666863f0000803f0000000000000080cdcc4c3f0000c03e666686bf0000803f0000000000000080cdcc4c3f85eb513e7b146ebf00000080000080bf00000080cdcc4cbf85eb513e666686bf00000080000080bf00000080cdcc4cbf85eb513e7b146ebf00000080000080bf00000080cdcc4c3f85eb513e7b146ebf00000080000080bf00000080cdcc4c3f85eb513e666686bf00000080000080bf00000080cdcc4cbf85eb513e666686bf00000080000080bf00000080cdcc4c3f3d0a873f7b146ebf000000800000803f00000080cdcc4cbf3d0a873f7b146ebf000000800000803f00000080cdcc4cbf3d0a873f666686bf000000800000803f00000080cdcc4c3f3d0a873f7b146ebf000000800000803f00000080cdcc4cbf3d0a873f666686bf000000800000803f00000080cdcc4c3f3d0a873f666686bf000000800000803f00000080cdcc4c3f85eb513e7b146ebf00000080000000000000803fcdcc4cbf85eb513e7b146ebf00000080000000000000803fcdcc4cbf3d0a873f7b146ebf00000080000000000000803fcdcc4c3f85eb513e7b146ebf00000080000000000000803fcdcc4cbf3d0a873f7b146ebf00000080000000000000803fcdcc4c3f3d0a873f7b146ebf00000080000000000000803fcdcc4cbf85eb513e7b146ebf000080bf0000000000000080cdcc4cbf85eb513e666686bf000080bf0000000000000080cdcc4cbf3d0a873f666686bf000080bf0000000000000080cdcc4cbf85eb513e7b146ebf000080bf0000000000000080cdcc4cbf3d0a873f666686bf000080bf0000000000000080cdcc4cbf3d0a873f7b146ebf000080bf0000000000000080cdcc4cbf85eb513e666686bf0000008000000000000080bfcdcc4c3f85eb513e666686bf0000008000000000000080bfcdcc4c3f3d0a873f666686bf0000008000000000000080bfcdcc4cbf85eb513e666686bf0000008000000080000080bfcdcc4c3f3d0a873f666686bf0000008000000080000080bfcdcc4cbf3d0a873f666686bf0000008000000080000080bfcdcc4c3f85eb513e666686bf0000803f0000000000000080cdcc4c3f85eb513e7b146ebf0000803f0000000000000080cdcc4c3f3d0a873f7b146ebf0000803f0000000000000080cdcc4c3f85eb513e666686bf0000803f0000000000000080cdcc4c3f3d0a873f7b146ebf0000803f0000000000000080cdcc4c3f3d0a873f666686bf0000803f00000000000000800000403f0000c03e85eb813f00000080000080bf00000080000040bf0000c03ef6287cbf00000080000080bf00000080000040bf0000c03e85eb813f00000080000080bf000000800000403f0000c03e85eb813f00000080000080bf000000800000403f0000c03ef6287cbf00000080000080bf00000080000040bf0000c03ef6287cbf00000080000080bf000000800000403fd7a3103f85eb813f000000800000803f00000080000040bfd7a3103f85eb813f000000800000803f00000080000040bfd7a3103ff6287cbf000000800000803f000000800000403fd7a3103f85eb813f000000800000803f00000080000040bfd7a3103ff6287cbf000000800000803f000000800000403fd7a3103ff6287cbf000000800000803f000000800000403f0000c03e85eb813f00000080000000000000803f000040bf0000c03e85eb813f00000080000000000000803f000040bfd7a3103f85eb813f00000080000000000000803f0000403f0000c03e85eb813f00000080000000000000803f000040bfd7a3103f85eb813f00000080000000000000803f0000403fd7a3103f85eb813f00000080000000000000803f000040bf0000c03e85eb813f000080bf0000000000000080000040bf0000c03ef6287cbf000080bf0000000000000080000040bfd7a3103ff6287cbf000080bf0000000000000080000040bf0000c03e85eb813f000080bf0000000000000080000040bfd7a3103ff6287cbf000080bf0000000000000080000040bfd7a3103f85eb813f000080bf0000000000000080000040bf0000c03ef6287cbf0000008000000000000080bf0000403f0000c03ef6287cbf0000008000000000000080bf0000403fd7a3103ff6287cbf0000008000000000000080bf000040bf0000c03ef6287cbf0000008000000080000080bf0000403fd7a3103ff6287cbf0000008000000080000080bf000040bfd7a3103ff6287cbf0000008000000080000080bf0000403f0000c03ef6287cbf0000803f00000000000000800000403f0000c03e85eb813f0000803f00000000000000800000403fd7a3103f85eb813f0000803f00000000000000800000403f0000c03ef6287cbf0000803f00000000000000800000403fd7a3103f85eb813f0000803f00000000000000800000403fd7a3103ff6287cbf0000803f0000000000000080ae47413f9cc4103f9a99793f00000080000080bf00000080ae4741bf9cc4103f0000c0be00000080000080bf00000080ae4741bf9cc4103f9a99793f00000080000080bf00000080ae47413f9cc4103f9a99793f00000080000080bf00000080ae47413f9cc4103f0000c0be00000080000080bf00000080ae4741bf9cc4103f0000c0be00000080000080bf00000080ae47413f022b173f9a99793f000000800000803f00000080ae4741bf022b173f9a99793f000000800000803f00000080ae4741bf022b173f0000c0be000000800000803f00000080ae47413f022b173f9a99793f000000800000803f00000080ae4741bf022b173f0000c0be000000800000803f00000080ae47413f022b173f0000c0be000000800000803f00000080ae47413f9cc4103f9a99793f00000080000000000000803fae4741bf9cc4103f9a99793f00000080000000000000803fae4741bf022b173f9a99793f00000080000000000000803fae47413f9cc4103f9a99793f00000080000000000000803fae4741bf022b173f9a99793f00000080000000000000803fae47413f022b173f9a99793f00000080000000000000803fae4741bf9cc4103f9a99793f000080bf0000000000000080ae4741bf9cc4103f0000c0be000080bf0000000000000080ae4741bf022b173f0000c0be000080bf0000000000000080ae4741bf9cc4103f9a99793f000080bf0000000000000080ae4741bf022b173f0000c0be000080bf0000000000000080ae4741bf022b173f9a99793f000080bf0000000000000080ae4741bf9cc4103f0000c0be0000008000000000000080bfae47413f9cc4103f0000c0be0000008000000000000080bfae47413f022b173f0000c0be0000008000000000000080bfae4741bf9cc4103f0000c0be0000008000000080000080bfae47413f022b173f0000c0be0000008000000080000080bfae4741bf022b173f0000c0be0000008000000080000080bfae47413f9cc4103f0000c0be0000803f0000000000000080ae47413f9cc4103f9a99793f0000803f0000000000000080ae47413f022b173f9a99793f0000803f0000000000000080ae47413f9cc4103f0000c0be0000803f0000000000000080ae47413f022b173f9a99793f0000803f0000000000000080ae47413f022b173f0000c0be0000803f0000000000000080295c2f3fd7a3103f8fc2f5be00000080000080bf000000809a99993dd7a3103ff6285cbf00000080000080bf000000809a99993dd7a3103f8fc2f5be00000080000080bf00000080295c2f3fd7a3103f8fc2f5be00000080000080bf00000080295c2f3fd7a3103ff6285cbf00000080000080bf000000809a99993dd7a3103ff6285cbf00000080000080bf00000080295c2f3f713d2a3f8fc2f5be000000800000803f000000809a99993d713d2a3f8fc2f5be000000800000803f000000809a99993d713d2a3ff6285cbf000000800000803f00000080295c2f3f713d2a3f8fc2f5be000000800000803f000000809a99993d713d2a3ff6285cbf000000800000803f00000080295c2f3f713d2a3ff6285cbf000000800000803f00000080295c2f3fd7a3103f8fc2f5be00000080000000000000803f9a99993dd7a3103f8fc2f5be00000080000000000000803f9a99993d713d2a3f8fc2f5be00000080000000000000803f295c2f3fd7a3103f8fc2f5be00000080000000000000803f9a99993d713d2a3f8fc2f5be00000080000000000000803f295c2f3f713d2a3f8fc2f5be00000080000000000000803f9a99993dd7a3103f8fc2f5be000080bf00000000000000809a99993dd7a3103ff6285cbf000080bf00000000000000809a99993d713d2a3ff6285cbf000080bf00000000000000809a99993dd7a3103f8fc2f5be000080bf00000000000000809a99993d713d2a3ff6285cbf000080bf00000000000000809a99993d713d2a3f8fc2f5be000080bf00000000000000809a99993dd7a3103ff6285cbf0000008000000000000080bf295c2f3fd7a3103ff6285cbf0000008000000000000080bf295c2f3f713d2a3ff6285cbf0000008000000000000080bf9a99993dd7a3103ff6285cbf0000008000000080000080bf295c2f3f713d2a3ff6285cbf0000008000000080000080bf9a99993d713d2a3ff6285cbf0000008000000080000080bf295c2f3fd7a3103ff6285cbf0000803f0000000000000080295c2f3fd7a3103f8fc2f5be0000803f0000000000000080295c2f3f713d2a3f8fc2f5be0000803f0000000000000080295c2f3fd7a3103ff6285cbf0000803f0000000000000080295c2f3f713d2a3f8fc2f5be0000803f0000000000000080295c2f3f713d2a3ff6285cbf0000803f00000000000000809a9999bdd7a3103f8fc2f5be00000080000080bf00000080295c2fbfd7a3103ff6285cbf00000080000080bf00000080295c2fbfd7a3103f8fc2f5be00000080000080bf000000809a9999bdd7a3103f8fc2f5be00000080000080bf000000809a9999bdd7a3103ff6285cbf00000080000080bf00000080295c2fbfd7a3103ff6285cbf00000080000080bf000000809a9999bd713d2a3f8fc2f5be000000800000803f00000080295c2fbf713d2a3f8fc2f5be000000800000803f00000080295c2fbf713d2a3ff6285cbf000000800000803f000000809a9999bd713d2a3f8fc2f5be000000800000803f00000080295c2fbf713d2a3ff6285cbf000000800000803f000000809a9999bd713d2a3ff6285cbf000000800000803f000000809a9999bdd7a3103f8fc2f5be00000080000000000000803f295c2fbfd7a3103f8fc2f5be00000080000000000000803f295c2fbf713d2a3f8fc2f5be00000080000000000000803f9a9999bdd7a3103f8fc2f5be00000080000000000000803f295c2fbf713d2a3f8fc2f5be00000080000000000000803f9a9999bd713d2a3f8fc2f5be00000080000000000000803f295c2fbfd7a3103f8fc2f5be000080bf0000000000000080295c2fbfd7a3103ff6285cbf000080bf0000000000000080295c2fbf713d2a3ff6285cbf000080bf0000000000000080295c2fbfd7a3103f8fc2f5be000080bf0000000000000080295c2fbf713d2a3ff6285cbf000080bf0000000000000080295c2fbf713d2a3f8fc2f5be000080bf0000000000000080295c2fbfd7a3103ff6285cbf0000008000000000000080bf9a9999bdd7a3103ff6285cbf0000008000000000000080bf9a9999bd713d2a3ff6285cbf0000008000000000000080bf295c2fbfd7a3103ff6285cbf0000008000000080000080bf9a9999bd713d2a3ff6285cbf0000008000000080000080bf295c2fbf713d2a3ff6285cbf0000008000000080000080bf9a9999bdd7a3103ff6285cbf0000803f00000000000000809a9999bdd7a3103f8fc2f5be0000803f00000000000000809a9999bd713d2a3f8fc2f5be0000803f00000000000000809a9999bdd7a3103ff6285cbf0000803f00000000000000809a9999bd713d2a3f8fc2f5be0000803f00000000000000809a9999bd713d2a3ff6285cbf0000803f00000000000000808fc2353f00000000d7a3703f00000080000080bf000000803d0a173f0000000085eb513f00000080000080bf000000803d0a173f00000000d7a3703f00000080000080bf000000808fc2353f00000000d7a3703f00000080000080bf000000808fc2353f0000000085eb513f00000080000080bf000000803d0a173f0000000085eb513f00000080000080bf000000808fc2353f3333333ed7a3703f000000800000803f000000803d0a173f3333333ed7a3703f000000800000803f000000803d0a173f3333333e85eb513f000000800000803f000000808fc2353f3333333ed7a3703f000000800000803f000000803d0a173f3333333e85eb513f000000800000803f000000808fc2353f3333333e85eb513f000000800000803f000000808fc2353f00000000d7a3703f00000080000000000000803f3d0a173f00000000d7a3703f00000080000000000000803f3d0a173f3333333ed7a3703f00000080000000000000803f8fc2353f00000000d7a3703f00000080000000000000803f3d0a173f3333333ed7a3703f00000080000000000000803f8fc2353f3333333ed7a3703f00000080000000000000803f3d0a173f00000000d7a3703f000080bf00000000000000803d0a173f0000000085eb513f000080bf00000000000000803d0a173f3333333e85eb513f000080bf00000000000000803d0a173f00000000d7a3703f000080bf00000000000000803d0a173f3333333e85eb513f000080bf00000000000000803d0a173f3333333ed7a3703f000080bf00000000000000803d0a173f0000000085eb513f0000008000000000000080bf8fc2353f0000000085eb513f0000008000000000000080bf8fc2353f3333333e85eb513f0000008000000000000080bf3d0a173f0000000085eb513f0000008000000080000080bf8fc2353f3333333e85eb513f0000008000000080000080bf3d0a173f3333333e85eb513f0000008000000080000080bf8fc2353f0000000085eb513f0000803f00000000000000808fc2353f00000000d7a3703f0000803f00000000000000808fc2353f3333333ed7a3703f0000803f00000000000000808fc2353f0000000085eb513f0000803f00000000000000808fc2353f3333333ed7a3703f0000803f00000000000000808fc2353f3333333e85eb513f0000803f00000000000000808fc2353f0000000085eb51bf00000080000080bf000000803d0a173f00000000d7a370bf00000080000080bf000000803d0a173f0000000085eb51bf00000080000080bf000000808fc2353f0000000085eb51bf00000080000080bf000000808fc2353f00000000d7a370bf00000080000080bf000000803d0a173f00000000d7a370bf00000080000080bf000000808fc2353f3333333e85eb51bf000000800000803f000000803d0a173f3333333e85eb51bf000000800000803f000000803d0a173f3333333ed7a370bf000000800000803f000000808fc2353f3333333e85eb51bf000000800000803f000000803d0a173f3333333ed7a370bf000000800000803f000000808fc2353f3333333ed7a370bf000000800000803f000000808fc2353f0000000085eb51bf00000080000000000000803f3d0a173f0000000085eb51bf00000080000000000000803f3d0a173f3333333e85eb51bf00000080000000000000803f8fc2353f0000000085eb51bf00000080000000000000803f3d0a173f3333333e85eb51bf00000080000000000000803f8fc2353f3333333e85eb51bf00000080000000000000803f3d0a173f0000000085eb51bf000080bf00000000000000803d0a173f00000000d7a370bf000080bf00000000000000803d0a173f3333333ed7a370bf000080bf00000000000000803d0a173f0000000085eb51bf000080bf00000000000000803d0a173f3333333ed7a370bf000080bf00000000000000803d0a173f3333333e85eb51bf000080bf00000000000000803d0a173f00000000d7a370bf0000008000000000000080bf8fc2353f00000000d7a370bf0000008000000000000080bf8fc2353f3333333ed7a370bf0000008000000000000080bf3d0a173f00000000d7a370bf0000008000000080000080bf8fc2353f3333333ed7a370bf0000008000000080000080bf3d0a173f3333333ed7a370bf0000008000000080000080bf8fc2353f00000000d7a370bf0000803f00000000000000808fc2353f0000000085eb51bf0000803f00000000000000808fc2353f3333333e85eb51bf0000803f00000000000000808fc2353f00000000d7a370bf0000803f00000000000000808fc2353f3333333e85eb51bf0000803f00000000000000808fc2353f3333333ed7a370bf0000803f00000000000000803d0a17bf00000000d7a3703f00000080000080bf000000808fc235bf0000000085eb513f00000080000080bf000000808fc235bf00000000d7a3703f00000080000080bf000000803d0a17bf00000000d7a3703f00000080000080bf000000803d0a17bf0000000085eb513f00000080000080bf000000808fc235bf0000000085eb513f00000080000080bf000000803d0a17bf3333333ed7a3703f000000800000803f000000808fc235bf3333333ed7a3703f000000800000803f000000808fc235bf3333333e85eb513f000000800000803f000000803d0a17bf3333333ed7a3703f000000800000803f000000808fc235bf3333333e85eb513f000000800000803f000000803d0a17bf3333333e85eb513f000000800000803f000000803d0a17bf00000000d7a3703f00000080000000000000803f8fc235bf00000000d7a3703f00000080000000000000803f8fc235bf3333333ed7a3703f00000080000000000000803f3d0a17bf00000000d7a3703f00000080000000000000803f8fc235bf3333333ed7a3703f00000080000000000000803f3d0a17bf3333333ed7a3703f00000080000000000000803f8fc235bf00000000d7a3703f000080bf00000000000000808fc235bf0000000085eb513f000080bf00000000000000808fc235bf3333333e85eb513f000080bf00000000000000808fc235bf00000000d7a3703f000080bf00000000000000808fc235bf3333333e85eb513f000080bf00000000000000808fc235bf3333333ed7a3703f000080bf00000000000000808fc235bf0000000085eb513f0000008000000000000080bf3d0a17bf0000000085eb513f0000008000000000000080bf3d0a17bf3333333e85eb513f0000008000000000000080bf8fc235bf0000000085eb513f0000008000000080000080bf3d0a17bf3333333e85eb513f0000008000000080000080bf8fc235bf3333333e85eb513f0000008000000080000080bf3d0a17bf0000000085eb513f0000803f00000000000000803d0a17bf00000000d7a3703f0000803f00000000000000803d0a17bf3333333ed7a3703f0000803f00000000000000803d0a17bf0000000085eb513f0000803f00000000000000803d0a17bf3333333ed7a3703f0000803f00000000000000803d0a17bf3333333e85eb513f0000803f00000000000000803d0a17bf0000000085eb51bf00000080000080bf000000808fc235bf00000000d7a370bf00000080000080bf000000808fc235bf0000000085eb51bf00000080000080bf000000803d0a17bf0000000085eb51bf00000080000080bf000000803d0a17bf00000000d7a370bf00000080000080bf000000808fc235bf00000000d7a370bf00000080000080bf000000803d0a17bf3333333e85eb51bf000000800000803f000000808fc235bf3333333e85eb51bf000000800000803f000000808fc235bf3333333ed7a370bf000000800000803f000000803d0a17bf3333333e85eb51bf000000800000803f000000808fc235bf3333333ed7a370bf000000800000803f000000803d0a17bf3333333ed7a370bf000000800000803f000000803d0a17bf0000000085eb51bf00000080000000000000803f8fc235bf0000000085eb51bf00000080000000000000803f8fc235bf3333333e85eb51bf00000080000000000000803f3d0a17bf0000000085eb51bf00000080000000000000803f8fc235bf3333333e85eb51bf00000080000000000000803f3d0a17bf3333333e85eb51bf00000080000000000000803f8fc235bf0000000085eb51bf000080bf00000000000000808fc235bf00000000d7a370bf000080bf00000000000000808fc235bf3333333ed7a370bf000080bf00000000000000808fc235bf0000000085eb51bf000080bf00000000000000808fc235bf3333333ed7a370bf000080bf00000000000000808fc235bf3333333e85eb51bf000080bf00000000000000808fc235bf00000000d7a370bf0000008000000000000080bf3d0a17bf00000000d7a370bf0000008000000000000080bf3d0a17bf3333333ed7a370bf0000008000000000000080bf8fc235bf00000000d7a370bf0000008000000080000080bf3d0a17bf3333333ed7a370bf0000008000000080000080bf8fc235bf3333333ed7a370bf0000008000000080000080bf3d0a17bf00000000d7a370bf0000803f00000000000000803d0a17bf0000000085eb51bf0000803f00000000000000803d0a17bf3333333e85eb51bf0000803f00000000000000803d0a17bf00000000d7a370bf0000803f00000000000000803d0a17bf3333333e85eb51bf0000803f00000000000000803d0a17bf3333333ed7a370bf0000803f0000000000000080
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0.5275, z: 0}
+    m_Extent: {x: 0.8, y: 0.5275, z: 1.05}
+  m_CookingOptions: 30
+  m_PreBakeConvexCollisionMesh: 0
+  m_PreBakeTriangleCollisionMesh: 0
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
+--- !u!21 &3325765914558246092
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: wood
+  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EnvironmentReflections: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _Metallic: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _Smoothness: 0.52
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 0.7353569, g: 0.5838314, b: 0.42358282, a: 1}
+    - _Color: {r: 0.7353569, g: 0.58383137, b: 0.4235828, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &6464776190028464134
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: upholstery
+  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EnvironmentReflections: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _Metallic: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _Smoothness: 0.52
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 0.42358282, g: 0.6180314, b: 0.6799757, a: 1}
+    - _Color: {r: 0.4235828, g: 0.6180314, b: 0.6799757, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &9138739261111368283
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: black
+  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EnvironmentReflections: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _Metallic: 0.05
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _Smoothness: 0.52
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 0.20598412, g: 0.23479503, b: 0.26006746, a: 1}
+    - _Color: {r: 0.20598409, g: 0.234795, b: 0.26006743, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

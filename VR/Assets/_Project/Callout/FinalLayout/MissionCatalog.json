@@ -1,0 +1,211 @@
+{
+  "version": "3.0",
+  "status": "proposal_for_instructor_review",
+  "equipment_profiles_are_not_manufacturer_passports": true,
+  "sources": [
+    {
+      "id": "SRC01",
+      "title": "Боевой устав подразделений пожарной охраны, приказ МЧС России № 777 от 16.09.2024",
+      "url": "https://mchs.gov.ru/dokumenty/7449"
+    },
+    {
+      "id": "SRC02",
+      "title": "Федеральный закон № 123-ФЗ, статья 8 о классах пожаров",
+      "url": "https://47.mchs.gov.ru/deyatelnost/stranicy-s-glavnoy/zakonodatelstvo/normativno-pravovye-dokumenty-po-pozharnoy-bezopasnosti/federalnyy-zakon-ot-22-iyulya-2008g-123-fz-tehnicheskiy-reglament-o-trebovaniyah-pozharnoy-bezopasnosti"
+    },
+    {
+      "id": "SRC03",
+      "title": "МЧС России — воздушно-пенный огнетушитель",
+      "url": "https://mchs.gov.ru/ministerstvo/o-ministerstve/terminy-mchs-rossii/term/56"
+    },
+    {
+      "id": "SRC04",
+      "title": "МЧС России по Санкт-Петербургу — Огнетушители инструкция по применению",
+      "url": "https://78.mchs.gov.ru/deyatelnost/propaganda/propaganda-sredi-naseleniya/polezno-znat/ognetushiteli-instrukciya-po-primeneniyu"
+    },
+    {
+      "id": "SRC05",
+      "title": "МЧС России по Республике Крым — выбор и маркировка огнетушителей",
+      "url": "https://82.mchs.gov.ru/deyatelnost/rabota-s-obrashcheniyami-grazhdan/chasto-zadavaemye-voprosy/voprosy-nadzornoy-deyatelnosti-i-profilakticheskoy-raboty/chto-nuzhno-znat-i-na-chto-obrashchat-vnimanie-pri-vybore-ognetushiteley"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EQ_WATER_A",
+      "title": "Водный",
+      "mark": "ОВ / A",
+      "classes": [
+        "A"
+      ],
+      "agent": "Вода",
+      "effect": "water",
+      "text": "Для заданных очагов класса А. Применимость к классу В и электроустановкам под напряжением в этой карточке отсутствует."
+    },
+    {
+      "id": "EQ_POWDER_ABCE",
+      "title": "Порошковый",
+      "mark": "ОП / A B C E",
+      "classes": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "agent": "Порошок АВС",
+      "effect": "powder",
+      "text": "Для заданных очагов А и В. Вводные проекта не предусматривают применение к щиту под напряжением без подтверждённых параметров и ограничений конкретной модели."
+    },
+    {
+      "id": "EQ_FOAM_AB",
+      "title": "Воздушно-пенный",
+      "mark": "ОВП / A B",
+      "classes": [
+        "A",
+        "B"
+      ],
+      "agent": "Водный раствор пенообразователя",
+      "effect": "foam",
+      "text": "Для заданных очагов А и разлива дизельного топлива В. Для электроустановок под напряжением в этой карточке не применяется."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "S01",
+      "title": "Горение деревянной мебели",
+      "fire_class": "A",
+      "material": "Древесина",
+      "power": "confirmed_off",
+      "loadout": [
+        "EQ_WATER_A",
+        "EQ_POWDER_ABCE"
+      ],
+      "allowed": [
+        "EQ_WATER_A",
+        "EQ_POWDER_ABCE"
+      ],
+      "location": "Комната A",
+      "rescue": true,
+      "goals": [
+        "Осмотреть стол в комнате A и найти человека в комнате B",
+        "Передать сведения по рации",
+        "Сопроводить пострадавшего к сбору",
+        "Выполнить назначенную задачу у очага",
+        "Вернуться со звеном и доложить"
+      ],
+      "result": "Пострадавший спасён, очаг ликвидирован, звено вернулось",
+      "layout_source": "01_A_wood"
+    },
+    {
+      "id": "S02",
+      "title": "Разлив горючей жидкости",
+      "fire_class": "B",
+      "material": "Дизельное топливо",
+      "power": "confirmed_off",
+      "loadout": [
+        "EQ_WATER_A",
+        "EQ_POWDER_ABCE",
+        "EQ_FOAM_AB"
+      ],
+      "allowed": [
+        "EQ_POWDER_ABCE",
+        "EQ_FOAM_AB"
+      ],
+      "location": "Подсобная",
+      "rescue": true,
+      "goals": [
+        "Осмотреть разлив и уточнить вещество и питание",
+        "Доложить и получить задачу",
+        "Потушить разлив подходящим средством",
+        "Проверить комнату B и вывести человека",
+        "Передать итоговый доклад"
+      ],
+      "result": "Разлив потушен, пострадавший выведен, итоговый доклад принят",
+      "layout_source": "02_B_spill"
+    },
+    {
+      "id": "S03",
+      "title": "Щит под напряжением",
+      "fire_class": "E",
+      "material": "Материалы электроустановки под напряжением",
+      "power": "unknown",
+      "power_response": "confirmed_on",
+      "loadout": [
+        "EQ_WATER_A",
+        "EQ_FOAM_AB"
+      ],
+      "allowed": [],
+      "location": "Коридор",
+      "rescue": false,
+      "goals": [
+        "До входа увидеть состав выданного комплекта",
+        "Осмотреть щит и запросить статус",
+        "Получить подтверждение сохранения напряжения",
+        "Доложить об отсутствии подходящего средства",
+        "Выполнить команду на выход вместе со звеном",
+        "Передать сведения о непроверенной комнате B"
+      ],
+      "result": "Звено вышло, поиск передан, итоговый доклад принят",
+      "layout_source": "03_E_live"
+    },
+    {
+      "id": "S04",
+      "title": "Щит после обесточивания",
+      "fire_class": "A",
+      "material": "Тлеющая деревянная монтажная панель внутри обесточенного корпуса",
+      "power": "unknown",
+      "power_response": "confirmed_off",
+      "loadout": [
+        "EQ_WATER_A",
+        "EQ_POWDER_ABCE",
+        "EQ_FOAM_AB"
+      ],
+      "allowed": [
+        "EQ_WATER_A",
+        "EQ_POWDER_ABCE",
+        "EQ_FOAM_AB"
+      ],
+      "location": "Коридор",
+      "rescue": true,
+      "goals": [
+        "Осмотреть корпус щита",
+        "Запросить и получить подтверждение отключения",
+        "Осмотреть горящий материал и доложить результат",
+        "Выполнить назначенную задачу у очага",
+        "Проверить комнату B, вывести человека и доложить"
+      ],
+      "result": "Задача у очага выполнена, человек выведен, доклад передан",
+      "layout_source": "04_panel_isolated"
+    }
+  ],
+  "rules": {
+    "before_application": [
+      "scene_observed",
+      "required_facts_confirmed",
+      "assignment_received",
+      "label_read",
+      "equipment_ready",
+      "no_exit_order"
+    ],
+    "unknown_fact": "need_information",
+    "exit_order": "stop_application_and_change_goal",
+    "all_valid_choices_equal": true,
+    "critical": [
+      "apply_incompatible_agent",
+      "apply_before_required_confirmation",
+      "ignore_exit_order"
+    ],
+    "training": "stop_before_effect_explain_retry",
+    "assessment": "stop_attempt_show_review",
+    "resource_exhausted": "report_and_request_replacement_or_new_order",
+    "reset": [
+      "facts",
+      "goals",
+      "npc_positions",
+      "loadout",
+      "fire",
+      "resource",
+      "radio",
+      "journal"
+    ]
+  }
+}

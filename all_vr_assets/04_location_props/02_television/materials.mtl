@@ -1,0 +1,101 @@
+newmtl red
+Kd 0.72 0.025 0.035
+Ka 0.1 0.1 0.1
+Ks 0.15 0.15 0.15
+Ns 40
+
+newmtl black
+Kd 0.035 0.045 0.055
+Ka 0.1 0.1 0.1
+Ks 0.05 0.05 0.05
+Ns 40
+
+newmtl metal
+Kd 0.55 0.64 0.69
+Ka 0.1 0.1 0.1
+Ks 0.8 0.8 0.8
+Ns 40
+
+newmtl ivory
+Kd 0.8 0.73 0.5
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+Ns 40
+
+newmtl yellow
+Kd 1 0.62 0.025
+Ka 0.1 0.1 0.1
+Ks 0.1 0.1 0.1
+Ns 40
+
+newmtl orange
+Kd 1 0.19 0.008
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+Ns 40
+
+newmtl core
+Kd 1 0.87 0.2
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+Ns 40
+
+newmtl blue
+Kd 0.025 0.22 0.38
+Ka 0.1 0.1 0.1
+Ks 0.3 0.3 0.3
+Ns 40
+
+newmtl white
+Kd 0.89 0.92 0.91
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+Ns 40
+
+newmtl purple
+Kd 0.19 0.035 0.5
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+Ns 40
+
+newmtl concrete
+Kd 0.48 0.53 0.55
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+Ns 40
+
+newmtl steel
+Kd 0.17 0.22 0.25
+Ka 0.1 0.1 0.1
+Ks 0.65 0.65 0.65
+Ns 40
+
+newmtl cardboard
+Kd 0.55 0.34 0.16
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+Ns 40
+
+newmtl tape
+Kd 0.75 0.56 0.31
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+Ns 40
+
+newmtl green_plastic
+Kd 0.12 0.4 0.25
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+Ns 40
+
+newmtl water
+Kd 0.08 0.37 0.49
+Ka 0.1 0.1 0.1
+Ks 0.25 0.25 0.25
+Ns 40
+
+newmtl screen
+Kd 0.035 0.085 0.13
+Ka 0.1 0.1 0.1
+Ks 0.25 0.25 0.25
+Ns 40

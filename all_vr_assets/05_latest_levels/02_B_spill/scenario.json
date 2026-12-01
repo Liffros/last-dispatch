@@ -1,0 +1,1573 @@
+{
+  "scenario": {
+    "id": "02_B_spill",
+    "title": "Разлив горючей жидкости",
+    "ref": "4.2",
+    "fire": [
+      10.5,
+      5.35,
+      0.02
+    ],
+    "scale": 0.7,
+    "material": "combustible_liquid_to_be_specified",
+    "voltage": "not_applicable",
+    "decision": "Уточнить вещество и сопоставить его с документацией пенного средства; другие средства оценивать по условиям сценария.",
+    "branch": "suppression_and_rescue"
+  },
+  "source": "Техническое_задание_на_разработку_VR_игры.docx",
+  "coordinate_system": "Blender/OBJ Z-up, meters; GLB positions = [x,z,-y]",
+  "start_area": {
+    "type": "stair_landing",
+    "briefing_location": "before_apartment_door",
+    "down_flight_width_m": 1.4,
+    "up_flight_width_m": 1.4,
+    "step_rise_m": 0.15,
+    "step_tread_m": 0.28,
+    "half_landing_heights_m": [
+      -1.5,
+      1.5
+    ],
+    "walkable_stair_colliders_implemented": false
+  },
+  "layout_bounds_m": {
+    "apartment": [
+      0,
+      0,
+      12,
+      9
+    ],
+    "landing": [
+      0,
+      -4,
+      4,
+      0
+    ],
+    "stair_extension": [
+      0.3,
+      -8.3,
+      3.7,
+      -4
+    ],
+    "room_A": [
+      0,
+      2.4,
+      5,
+      9
+    ],
+    "room_B": [
+      5,
+      2.4,
+      9,
+      9
+    ],
+    "utility": [
+      9,
+      2.4,
+      12,
+      9
+    ]
+  },
+  "points": {
+    "spawn": [
+      1.7,
+      -1.45,
+      0
+    ],
+    "spawn_forward_blender": [
+      0,
+      1,
+      0
+    ],
+    "spawn_forward_gltf": [
+      0,
+      0,
+      -1
+    ],
+    "xr_origin_floor_level": true,
+    "safe_zone": [
+      2,
+      -2.75,
+      0
+    ],
+    "victim": [
+      7.65,
+      6.8,
+      0
+    ],
+    "fire": [
+      10.5,
+      5.35,
+      0.02
+    ],
+    "electrical_panel": [
+      8.15,
+      2.23,
+      1.15
+    ]
+  },
+  "escort_waypoints": [
+    [
+      7.65,
+      6.8,
+      0.025
+    ],
+    [
+      7.65,
+      3.6,
+      0.025
+    ],
+    [
+      6.8,
+      3.1,
+      0.025
+    ],
+    [
+      6.8,
+      1.2,
+      0.025
+    ],
+    [
+      1.7,
+      1.2,
+      0.025
+    ],
+    [
+      1.7,
+      -1.2,
+      0.025
+    ],
+    [
+      2,
+      -2.75,
+      0.025
+    ]
+  ],
+  "objects": [
+    {
+      "id": "Floor_0_0",
+      "asset": "floor",
+      "position_blender_m": [
+        0,
+        0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_0_0",
+      "asset": "ceiling",
+      "position_blender_m": [
+        0,
+        0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_0_3",
+      "asset": "floor",
+      "position_blender_m": [
+        0,
+        3,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_0_3",
+      "asset": "ceiling",
+      "position_blender_m": [
+        0,
+        3,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_0_6",
+      "asset": "floor",
+      "position_blender_m": [
+        0,
+        6,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_0_6",
+      "asset": "ceiling",
+      "position_blender_m": [
+        0,
+        6,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_3_0",
+      "asset": "floor",
+      "position_blender_m": [
+        3,
+        0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_3_0",
+      "asset": "ceiling",
+      "position_blender_m": [
+        3,
+        0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_3_3",
+      "asset": "floor",
+      "position_blender_m": [
+        3,
+        3,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_3_3",
+      "asset": "ceiling",
+      "position_blender_m": [
+        3,
+        3,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_3_6",
+      "asset": "floor",
+      "position_blender_m": [
+        3,
+        6,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_3_6",
+      "asset": "ceiling",
+      "position_blender_m": [
+        3,
+        6,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_6_0",
+      "asset": "floor",
+      "position_blender_m": [
+        6,
+        0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_6_0",
+      "asset": "ceiling",
+      "position_blender_m": [
+        6,
+        0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_6_3",
+      "asset": "floor",
+      "position_blender_m": [
+        6,
+        3,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_6_3",
+      "asset": "ceiling",
+      "position_blender_m": [
+        6,
+        3,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_6_6",
+      "asset": "floor",
+      "position_blender_m": [
+        6,
+        6,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_6_6",
+      "asset": "ceiling",
+      "position_blender_m": [
+        6,
+        6,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_9_0",
+      "asset": "floor",
+      "position_blender_m": [
+        9,
+        0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_9_0",
+      "asset": "ceiling",
+      "position_blender_m": [
+        9,
+        0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_9_3",
+      "asset": "floor",
+      "position_blender_m": [
+        9,
+        3,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_9_3",
+      "asset": "ceiling",
+      "position_blender_m": [
+        9,
+        3,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Floor_9_6",
+      "asset": "floor",
+      "position_blender_m": [
+        9,
+        6,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_9_6",
+      "asset": "ceiling",
+      "position_blender_m": [
+        9,
+        6,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Landing_floor_0_-4",
+      "asset": "floor",
+      "position_blender_m": [
+        0,
+        -4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_landing_0_-4",
+      "asset": "ceiling",
+      "position_blender_m": [
+        0,
+        -4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Landing_floor_0_-1",
+      "asset": "floor",
+      "position_blender_m": [
+        0,
+        -1,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        0.3333333333333333,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_landing_0_-1",
+      "asset": "ceiling",
+      "position_blender_m": [
+        0,
+        -1,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        0.3333333333333333,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Landing_floor_3_-4",
+      "asset": "floor",
+      "position_blender_m": [
+        3,
+        -4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.3333333333333333,
+        1.0,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_landing_3_-4",
+      "asset": "ceiling",
+      "position_blender_m": [
+        3,
+        -4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.3333333333333333,
+        1.0,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Landing_floor_3_-1",
+      "asset": "floor",
+      "position_blender_m": [
+        3,
+        -1,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.3333333333333333,
+        0.3333333333333333,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Ceiling_landing_3_-1",
+      "asset": "ceiling",
+      "position_blender_m": [
+        3,
+        -1,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.3333333333333333,
+        0.3333333333333333,
+        1
+      ],
+      "kind": "ceiling"
+    },
+    {
+      "id": "Entrance_filler_0_0",
+      "asset": "wall",
+      "position_blender_m": [
+        0.0,
+        0.0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.06666666666666665,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Entrance_door_0",
+      "asset": "door",
+      "position_blender_m": [
+        0.19999999999999996,
+        0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "wall"
+    },
+    {
+      "id": "Entrance_end_0",
+      "asset": "wall",
+      "position_blender_m": [
+        3.2,
+        0.0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Entrance_end_1",
+      "asset": "wall",
+      "position_blender_m": [
+        6.2,
+        0.0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Entrance_end_2",
+      "asset": "wall",
+      "position_blender_m": [
+        9.2,
+        0.0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.9333333333333336,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Corridor_filler_0_0",
+      "asset": "wall",
+      "position_blender_m": [
+        0.0,
+        2.4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.3666666666666667,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Corridor_door_0",
+      "asset": "door",
+      "position_blender_m": [
+        1.1,
+        2.4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "wall"
+    },
+    {
+      "id": "Corridor_filler_1_0",
+      "asset": "wall",
+      "position_blender_m": [
+        4.1,
+        2.4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.4000000000000001,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Corridor_door_1",
+      "asset": "door",
+      "position_blender_m": [
+        5.3,
+        2.4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "wall"
+    },
+    {
+      "id": "Corridor_filler_2_0",
+      "asset": "wall",
+      "position_blender_m": [
+        8.3,
+        2.4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.2333333333333331,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Corridor_door_2",
+      "asset": "door",
+      "position_blender_m": [
+        9.0,
+        2.4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "wall"
+    },
+    {
+      "id": "Outer_left_0",
+      "asset": "wall",
+      "position_blender_m": [
+        0.0,
+        0.0,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Outer_left_1",
+      "asset": "wall",
+      "position_blender_m": [
+        1.8369701987210297e-16,
+        3.0,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Outer_left_2",
+      "asset": "wall",
+      "position_blender_m": [
+        3.6739403974420594e-16,
+        6.0,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Outer_right_0",
+      "asset": "wall",
+      "position_blender_m": [
+        12.0,
+        0.0,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Outer_right_1",
+      "asset": "wall",
+      "position_blender_m": [
+        12.0,
+        3.0,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Outer_right_2",
+      "asset": "wall",
+      "position_blender_m": [
+        12.0,
+        6.0,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Back_A_filler_0_0",
+      "asset": "wall",
+      "position_blender_m": [
+        0.0,
+        9.0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.3333333333333333,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Back_A_window_0",
+      "asset": "window",
+      "position_blender_m": [
+        1.0,
+        9,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "wall"
+    },
+    {
+      "id": "Back_A_end_0",
+      "asset": "wall",
+      "position_blender_m": [
+        4.0,
+        9.0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.3333333333333333,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Back_B_filler_0_0",
+      "asset": "wall",
+      "position_blender_m": [
+        5.0,
+        9.0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.16666666666666666,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Back_B_window_0",
+      "asset": "window",
+      "position_blender_m": [
+        5.5,
+        9,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "wall"
+    },
+    {
+      "id": "Back_B_end_0",
+      "asset": "wall",
+      "position_blender_m": [
+        8.5,
+        9.0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.16666666666666666,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Back_utility_0",
+      "asset": "wall",
+      "position_blender_m": [
+        9.0,
+        9.0,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Partition_A_B_0",
+      "asset": "wall",
+      "position_blender_m": [
+        5.0,
+        2.4,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Partition_A_B_1",
+      "asset": "wall",
+      "position_blender_m": [
+        5.0,
+        5.4,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Partition_A_B_2",
+      "asset": "wall",
+      "position_blender_m": [
+        5.0,
+        8.4,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        0.19999999999999987,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Partition_B_utility_0",
+      "asset": "wall",
+      "position_blender_m": [
+        9.0,
+        2.4,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Partition_B_utility_1",
+      "asset": "wall",
+      "position_blender_m": [
+        9.0,
+        5.4,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Partition_B_utility_2",
+      "asset": "wall",
+      "position_blender_m": [
+        9.0,
+        8.4,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        0.19999999999999987,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Landing_left_0",
+      "asset": "wall",
+      "position_blender_m": [
+        0.0,
+        -4.0,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Landing_left_1",
+      "asset": "wall",
+      "position_blender_m": [
+        1.8369701987210297e-16,
+        -1.0,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        0.3333333333333333,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Landing_right_0",
+      "asset": "wall",
+      "position_blender_m": [
+        4.0,
+        -4.0,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        1.0,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Landing_right_1",
+      "asset": "wall",
+      "position_blender_m": [
+        4.0,
+        -1.0,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": [
+        0.3333333333333333,
+        1,
+        1
+      ],
+      "kind": "wall"
+    },
+    {
+      "id": "Lower_half_landing",
+      "asset": "floor",
+      "position_blender_m": [
+        0.3,
+        -8.3,
+        -1.5
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.4666666666666666,
+        0.5,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Upper_half_landing",
+      "asset": "floor",
+      "position_blender_m": [
+        2.3,
+        -8.3,
+        1.5
+      ],
+      "rotation_z_degrees": 0,
+      "scale": [
+        0.4666666666666666,
+        0.5,
+        1
+      ],
+      "kind": "floor"
+    },
+    {
+      "id": "Equipment_ext",
+      "asset": "ext",
+      "position_blender_m": [
+        0.42,
+        -2.9,
+        0.48
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Equipment_hose",
+      "asset": "hose",
+      "position_blender_m": [
+        3.4,
+        -1.8,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 0.8,
+      "kind": "prop"
+    },
+    {
+      "id": "Equipment_cam",
+      "asset": "cam",
+      "position_blender_m": [
+        0.45,
+        -1.5,
+        0.48
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Equipment_agent_placeholder_1",
+      "asset": "ext",
+      "position_blender_m": [
+        0.42,
+        -2.6,
+        0.48
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Equipment_agent_placeholder_2",
+      "asset": "ext",
+      "position_blender_m": [
+        0.42,
+        -2.3,
+        0.48
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Partner_NPC",
+      "asset": "assembled",
+      "position_blender_m": [
+        3.35,
+        -0.65,
+        0
+      ],
+      "rotation_z_degrees": 180,
+      "scale": 1,
+      "kind": "npc"
+    },
+    {
+      "id": "Victim_NPC",
+      "asset": "person",
+      "position_blender_m": [
+        7.65,
+        6.8,
+        0
+      ],
+      "rotation_z_degrees": 20,
+      "scale": 1,
+      "kind": "npc"
+    },
+    {
+      "id": "Living_sofa",
+      "asset": "sofa",
+      "position_blender_m": [
+        1.35,
+        7.85,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Wooden_table",
+      "asset": "table",
+      "position_blender_m": [
+        2.65,
+        6.2,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Living_chair",
+      "asset": "chair",
+      "position_blender_m": [
+        3.9,
+        6.35,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Television",
+      "asset": "tv",
+      "position_blender_m": [
+        1.1,
+        3.5,
+        0.7
+      ],
+      "rotation_z_degrees": 180,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Bed",
+      "asset": "bed",
+      "position_blender_m": [
+        6.1,
+        7.5,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Wardrobe",
+      "asset": "cabinet",
+      "position_blender_m": [
+        8.25,
+        8.55,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Bedroom_shelf",
+      "asset": "shelf",
+      "position_blender_m": [
+        8.65,
+        4,
+        0
+      ],
+      "rotation_z_degrees": 90,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Refrigerator",
+      "asset": "fridge",
+      "position_blender_m": [
+        11.55,
+        8.4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Utility_rack",
+      "asset": "rack",
+      "position_blender_m": [
+        10,
+        8.5,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Chemical_det",
+      "asset": "det",
+      "position_blender_m": [
+        9.65,
+        8.45,
+        0.68
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Chemical_spray",
+      "asset": "spray",
+      "position_blender_m": [
+        10,
+        8.45,
+        0.68
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Chemical_jug",
+      "asset": "jug",
+      "position_blender_m": [
+        10.35,
+        8.45,
+        1.18
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Boxes",
+      "asset": "boxes",
+      "position_blender_m": [
+        11.25,
+        6.9,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Jerrycan",
+      "asset": "can",
+      "position_blender_m": [
+        11.35,
+        5.4,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Barrel",
+      "asset": "barrel",
+      "position_blender_m": [
+        11.3,
+        4.1,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Electrical_panel",
+      "asset": "panel",
+      "position_blender_m": [
+        8.15,
+        2.23,
+        1.15
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "prop"
+    },
+    {
+      "id": "Combustible_spill",
+      "asset": "puddle",
+      "position_blender_m": [
+        10.5,
+        5.35,
+        0
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 1,
+      "kind": "hazard"
+    },
+    {
+      "id": "Active_fire",
+      "asset": "fire",
+      "position_blender_m": [
+        10.5,
+        5.35,
+        0.02
+      ],
+      "rotation_z_degrees": 0,
+      "scale": 0.7,
+      "kind": "hazard"
+    }
+  ],
+  "requirements": [
+    "5.1 movement and interaction",
+    "5.2 observed and unknown facts",
+    "5.3 radio dialogue choices",
+    "5.4 equipment labels and applicability",
+    "5.5 changing visibility and withdrawal order",
+    "5.6 escorted victim arrival",
+    "5.7 event log and debrief",
+    "6 scenario-specific completion"
+  ],
+  "architecture_source": "Original blockout_kit meshes: wall, door, window, floor, ceiling; cropped filler modules use local X/Y scaling only.",
+  "vr_setup": {
+    "world_unit": "meter",
+    "ceiling_height_m": 3,
+    "door_opening_m": [
+      1.2,
+      2.2
+    ],
+    "corridor_axis_width_m": 2.4,
+    "corridor_clear_width_m": 2.2,
+    "colliders_implemented": false,
+    "headset_tested": false,
+    "render_optimization_implemented": false
+  },
+  "implementation_status": "Static level blockout only; no scripts, colliders, navigation, smoke, interaction or scoring implemented.",
+  "designer_assumptions": [
+    "12 x 9 m apartment and 4 x 4 m landing are design choices, not dimensions from the specification.",
+    "Victim is placed in room B for comparison across scenarios.",
+    "Live-voltage variant demonstrates the no-applicable-equipment withdrawal branch.",
+    "Actual substances, equipment models, operating limits, dialogue wording and scoring need subject-matter approval under section 7."
+  ],
+  "event_log_fields": [
+    "timestamp",
+    "known_facts",
+    "unknown_facts",
+    "selected_action",
+    "selected_equipment",
+    "active_order",
+    "completed_objectives",
+    "error_reason"
+  ],
+  "suggested_states": [
+    "briefing",
+    "search",
+    "report_fire",
+    "request_missing_information",
+    "inspect_equipment",
+    "confirm_decision",
+    "suppression_or_withdrawal",
+    "escort_if_authorized",
+    "regroup",
+    "final_report",
+    "debrief"
+  ],
+  "safety_rule_data": {
+    "approved": false,
+    "equipment_models": null,
+    "liquid_identity": null,
+    "panel_materials": null,
+    "operating_limits": null,
+    "rule_sources_to_verify": "Section 7 of supplied specification"
+  }
+}
