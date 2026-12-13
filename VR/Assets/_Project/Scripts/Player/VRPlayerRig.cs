@@ -3,8 +3,10 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Controls;
 using UnityEngine.InputSystem.XR;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.XR;
 using UnityEngine.XR.Management;
+using UnityEngine.XR.OpenXR;
 using FirefighterVR.Interactions;
 using FirefighterVR.UI;
 
@@ -60,22 +62,45 @@ namespace FirefighterVR.Player
         {
             SetDesktop();
             string[] args = System.Environment.GetCommandLineArgs();
-            if (Array.IndexOf(args, "--desktop") >= 0 || Application.isBatchMode
-                || (Application.isEditor && Array.IndexOf(args, "--xr") < 0)) yield break;
+            bool vrRequested = Array.IndexOf(args, "--vr") >= 0 || Array.IndexOf(args, "--xr") >= 0;
+            if (Array.IndexOf(args, "--desktop") >= 0 || (Application.isBatchMode && !vrRequested))
+            {
+                Debug.Log("[LastDispatch VR] mode=desktop reason=startup_arguments");
+                yield break;
+            }
+
+            bool wasRunningInBackground = Application.runInBackground;
+            Application.runInBackground = true;
             xrManager = XRGeneralSettings.Instance != null ? XRGeneralSettings.Instance.Manager : null;
-            if (xrManager == null) yield break;
-            if (xrManager.activeLoader == null) yield return xrManager.InitializeLoader();
-            if (xrManager.activeLoader == null) yield break;
+            if (xrManager != null && xrManager.activeLoader == null)
+                yield return xrManager.InitializeLoader();
+            if (xrManager == null || xrManager.activeLoader == null)
+            {
+                Application.runInBackground = wasRunningInBackground;
+                ReportVRFailure(vrRequested, "openxr_initialization_failed");
+                yield break;
+            }
+
+            head.GetUniversalAdditionalCameraData().allowXRRendering = true;
             xrManager.StartSubsystems();
 
             var displays = new System.Collections.Generic.List<XRDisplaySubsystem>();
-            SubsystemManager.GetSubsystems(displays);
-            xr = displays.Exists(display => display.running);
+            float deadline = Time.realtimeSinceStartup + 10f;
+            do
+            {
+                SubsystemManager.GetSubsystems(displays);
+                xr = displays.Exists(display => display.running);
+                if (xr) break;
+                yield return null;
+            } while (Time.realtimeSinceStartup < deadline);
             if (!xr)
             {
                 xrManager.StopSubsystems();
                 xrManager.DeinitializeLoader();
                 xrManager = null;
+                head.GetUniversalAdditionalCameraData().allowXRRendering = false;
+                Application.runInBackground = wasRunningInBackground;
+                ReportVRFailure(vrRequested, "xr_display_start_timeout");
                 yield break;
             }
 
@@ -86,15 +111,21 @@ namespace FirefighterVR.Player
             recenterRequested = true;
             left.SetDesktop(false);
             right.SetDesktop(false);
-            head.stereoTargetEye = StereoTargetEyeMask.Both;
             ui.ConfigureView(true);
+            Debug.Log($"[LastDispatch VR] mode=vr runtime={OpenXRRuntime.name}");
+        }
+
+        private void ReportVRFailure(bool vrRequested, string reason)
+        {
+            Debug.LogWarning($"[LastDispatch VR] mode=desktop reason={reason}");
+            if (vrRequested || Application.isEditor) ui.ShowVRStartupError();
         }
 
         private void SetDesktop()
         {
             left.SetDesktop(true);
             right.SetDesktop(true);
-            head.stereoTargetEye = StereoTargetEyeMask.None;
+            head.GetUniversalAdditionalCameraData().allowXRRendering = false;
             ui.ConfigureView(false);
         }
 
@@ -182,7 +213,7 @@ namespace FirefighterVR.Player
             foreach (var device in InputSystem.devices)
             {
                 if (device is XRHMD display) hmd = display;
-                if (!(device is XRController hand)) continue;
+                if (!(device is XRController hand) || !hand.isTracked.isPressed) continue;
                 foreach (var usage in hand.usages)
                 {
                     if (usage == UnityEngine.InputSystem.CommonUsages.LeftHand) leftDevice = hand;
@@ -192,18 +223,20 @@ namespace FirefighterVR.Player
             if (hmd != null && hmd.isTracked.isPressed)
             {
                 Vector3 headPosition = hmd.devicePosition.ReadValue();
-                if (recenterRequested)
+                bool recenter = recenterRequested;
+                if (recenter)
                 {
                     trackingBase = new Vector3(headPosition.x, headPosition.y > 0.7f ? 0f : headPosition.y - 1.65f, headPosition.z);
                     recenterRequested = false;
                 }
                 head.transform.SetLocalPositionAndRotation(headPosition - trackingBase, hmd.deviceRotation.ReadValue());
+                if (recenter) ui.RecenterVRPanel();
             }
 
             TrackHand(left, leftDevice, ref leftButtons);
             TrackHand(right, rightDevice, ref rightButtons);
-            Vector2 movement = leftDevice?.TryGetChildControl<Vector2Control>("thumbstick")?.ReadValue() ?? Vector2.zero;
-            Vector2 turn = rightDevice?.TryGetChildControl<Vector2Control>("thumbstick")?.ReadValue() ?? Vector2.zero;
+            Vector2 movement = ReadStick(leftDevice);
+            Vector2 turn = ReadStick(rightDevice);
             if (Mathf.Abs(turn.x) > 0.65f && !turnLatched && !ui.HasPanel) SnapTurn(Mathf.Sign(turn.x) * 45f);
             turnLatched = Mathf.Abs(turn.x) > 0.5f;
             Move(!ui.HasPanel && movement.magnitude > 0.18f ? movement : Vector2.zero, false);
@@ -212,7 +245,7 @@ namespace FirefighterVR.Player
 
         private void TrackHand(HandController hand, XRController device, ref ControllerButtons previous)
         {
-            if (recenterRequested || device == null || !device.isTracked.isPressed)
+            if (recenterRequested || device == null)
             {
                 hand.TryRelease();
                 hand.gameObject.SetActive(false);
@@ -224,17 +257,22 @@ namespace FirefighterVR.Player
             Vector3 position = device.devicePosition.ReadValue();
             Quaternion rotation = device.deviceRotation.ReadValue();
             hand.transform.SetLocalPositionAndRotation(position - trackingBase, rotation);
-            var aimPosition = device.TryGetChildControl<Vector3Control>("pointerPosition");
-            var aimRotation = device.TryGetChildControl<QuaternionControl>("pointerRotation");
-            hand.SetTrackedAim((aimPosition?.ReadValue() ?? position) - trackingBase, aimRotation?.ReadValue() ?? rotation);
+            var aimPosition = device.TryGetChildControl<Vector3Control>("pointerPosition")
+                ?? device.TryGetChildControl<Vector3Control>("pointer/position");
+            var aimRotation = device.TryGetChildControl<QuaternionControl>("pointerRotation")
+                ?? device.TryGetChildControl<QuaternionControl>("pointer/rotation");
+            Quaternion direction = aimRotation?.ReadValue() ?? rotation;
+            bool validAim = Quaternion.Dot(direction, direction) > 0.5f;
+            Vector3 origin = validAim && aimPosition != null ? aimPosition.ReadValue() : position;
+            hand.SetTrackedAim(origin - trackingBase, validAim ? direction : rotation);
 
             var current = new ControllerButtons
             {
-                grip = Down(device, "gripPressed", "grip"),
-                trigger = Down(device, "triggerPressed", "trigger"),
-                radio = device.TryGetChildControl<ButtonControl>("primaryButton")?.isPressed ?? false,
-                card = device.TryGetChildControl<ButtonControl>("secondaryButton")?.isPressed ?? false,
-                menu = device.TryGetChildControl<ButtonControl>("thumbstickClicked")?.isPressed ?? false
+                grip = Down(device, "gripPressed", "gripButton", "grip"),
+                trigger = Down(device, "triggerPressed", "triggerButton", "trigger"),
+                radio = ButtonDown(device, "primaryButton", hand.Hand == HandType.Left ? "buttonX" : "buttonA"),
+                card = ButtonDown(device, "secondaryButton", hand.Hand == HandType.Left ? "buttonY" : "buttonB"),
+                menu = ButtonDown(device, "thumbstickClicked", "primary2DAxisClick")
             };
             if (current.radio && !previous.radio) ui.ToggleRadio();
             if (current.card && !previous.card) ui.ToggleEquipment();
@@ -258,11 +296,28 @@ namespace FirefighterVR.Player
             previous = current;
         }
 
-        private static bool Down(XRController device, string buttonPath, string axisPath)
+        // Some PC streaming drivers use Unity XR usage names instead of OpenXR control names.
+        private static Vector2 ReadStick(XRController device)
         {
-            return (device.TryGetChildControl<ButtonControl>(buttonPath)?.isPressed ?? false)
-                || (device.TryGetChildControl<AxisControl>(axisPath)?.ReadValue() ?? 0f) > 0.65f;
+            if (device == null) return Vector2.zero;
+            var stick = device.TryGetChildControl("thumbstick") as Vector2Control
+                ?? device.TryGetChildControl("primary2DAxis") as Vector2Control;
+            return stick?.ReadValue() ?? Vector2.zero;
         }
+
+        private static bool ButtonDown(XRController device, string buttonPath, string alternatePath)
+        {
+            var button = device.TryGetChildControl(buttonPath) as ButtonControl
+                ?? device.TryGetChildControl(alternatePath) as ButtonControl;
+            return button != null && button.isPressed;
+        }
+
+        private static bool Down(XRController device, string buttonPath, string alternatePath, string axisPath)
+        {
+            return ButtonDown(device, buttonPath, alternatePath)
+                || (device.TryGetChildControl(axisPath) as AxisControl)?.ReadValue() > 0.65f;
+        }
+
         public void Interact(HandController hand, bool grab)
         {
             if (!Physics.Raycast(hand.AimRay, out RaycastHit hit, 2.8f, WorldLayers.AimMask, QueryTriggerInteraction.Collide)) return;

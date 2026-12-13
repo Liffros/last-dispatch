@@ -11,6 +11,7 @@ namespace FirefighterVR.Core
         private readonly HashSet<EquipmentCard> read = new HashSet<EquipmentCard>();
         private Order order;
         private PowerStatus power;
+        public bool PowerDisconnected => power == PowerStatus.Disconnected;
         private FireClass knownClass;
         private EquipmentCard approved, exhausted;
         private bool observed, reported, checkedKit, liquidKnown, rechecked, victimReported, escorting, farChecked;

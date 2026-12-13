@@ -4,9 +4,9 @@
 
 ## Запуск
 
-- **Windows x64.** Распакуйте `LastDispatch_Windows.zip` целиком и запустите `LastDispatch.exe`. Для запуска на мониторе без инициализации OpenXR используйте аргумент `--desktop`.
-- **PC VR.** Подключите шлем, запустите его OpenXR-среду и откройте тот же файл. В проекте настроены Oculus Touch, Meta Quest Touch Pro, Meta Quest Touch Plus и Valve Index.
-- **Unity.** Откройте вложенный проект `VR` в Unity 6000.6.7f1. Выберите **Last Dispatch → Открыть игровую сцену** и нажмите Play. Для VR в редакторе передайте `--xr` при запуске Unity.
+- **Windows x64.** Если вы скачали исходники с GitHub, откройте проект в Unity по инструкции ниже. Для запуска готовой сборки откройте `LastDispatch.exe`. Для запуска на мониторе без инициализации OpenXR используйте аргумент `--desktop`.
+- **PC VR.** Подключите шлем, запустите его OpenXR-среду и откройте тот же файл. В проекте Unity настроены Oculus Touch, Meta Quest Touch Pro, Meta Quest Touch Plus, Valve Index и контроллеры PICO 4, 4 Ultra и Neo3. При подключении через PICO Connect и SteamVR в Unity можно выбрать **Edit → Project Settings → XR Plug-in Management → OpenXR → PC → Play Mode OpenXR Runtime → SteamVR**.
+- **Unity.** Откройте вложенный проект `VR` в Unity 6000.6.7f1. Если на ПК уже работает OpenXR, подключите шлем. Выберите **Last Dispatch → Открыть игровую сцену** и нажмите **Play**. Игра автоматически запускается в VR при доступном OpenXR-дисплее и открывается на мониторе, если VR недоступен.
 - **Сборка.** Команда **Last Dispatch → Собрать Windows x64** создаёт Windows-версию рядом с проектом.
 
 ## Управление

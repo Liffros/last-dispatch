@@ -21,10 +21,12 @@ namespace FirefighterVR.Environment
         private SafeZoneArea assembly;
         private Transform partner;
         private ResponderVisual partnerVisual;
-        private Vector3 approach, entry, hall, regroup;
-        private Vector3[] partnerRoute;
-        private int next;
-        private bool active, entered, returning, escorting, warned;
+        private Vector3 approach, entry, standby, regroup;
+        private Renderer[] meshes;
+        private Transform resident;
+        private DispatchAudio sound;
+        private float flank = -3.48f;
+        private bool active, entered, returning, hidden, warned;
         private float lastDepth;
         private AudioClip decoyClip;
 
@@ -42,14 +44,18 @@ namespace FirefighterVR.Environment
 
             approach = new Vector3(spawn.x, 0f, .67f);
             entry = new Vector3(spawn.x, 0f, -.52f);
-            hall = new Vector3(spawn.x - .26f, 0f, -1.15f);
-            regroup = safe + new Vector3(-.54f, 0f, -.16f);
+            regroup = safe + new Vector3(-.69f, 0f, .42f);
             assembly = Node("Точка сбора", safe).gameObject.AddComponent<SafeZoneArea>();
             rig.ConfigureSpawn(spawn + Vector3.up * .035f, Quaternion.LookRotation(forward));
             partner = Node("Напарник", layout.Position("Partner_NPC"));
             partner.rotation = Quaternion.LookRotation(spawn - partner.position);
             partnerVisual = new ResponderVisual(Instantiate(apartment.Firefighter, partner).transform);
+            standby = partner.position;
+            foreach (var body in partner.GetComponentsInChildren<Collider>(true)) body.enabled = false;
+            meshes = partner.GetComponentsInChildren<Renderer>(true);
             if (!start) return;
+            sound = manager.GetComponent<DispatchAudio>();
+            sound.Begin(transform, partner, assembly.transform);
 
             if (scenario.rescue) BuildVictim(apartment.Resident, LayoutData.Coordinates(layout.points.victim), escortRoute);
             BuildEquipment(assets, scenario, layout, station, effects, apartment);
@@ -65,6 +71,8 @@ namespace FirefighterVR.Environment
         private void BuildVictim(GameObject model, Vector3 position, Vector3[] route)
         {
             var person = Node("Пострадавший", position);
+            resident = person;
+            sound.Victim(person);
             person.gameObject.AddComponent<CapsuleCollider>().radius = .31f;
             var visual = new ResponderVisual(Instantiate(model, person).transform);
             var npc = person.gameObject.AddComponent<VictimNPC>();
@@ -93,6 +101,7 @@ namespace FirefighterVR.Environment
                 item.Configure(card, mission, effects.MakeSpray(transform, index), visual.Find("Muzzle"), visual.Find("Pin"),
                     stream.transform, visual.Find("Lever"), station.ShowApplication);
                 items.Add(item);
+                sound.Equipment(item);
             }
         }
 
@@ -117,6 +126,7 @@ namespace FirefighterVR.Environment
             fire.Configure(mission, particles.flames, particles.smoke, light, Node("Основание эффекта", source), false);
             if (spill) fire.CreateCover(source, effects.FoamMaterial);
             fire.ResetFire();
+            sound.Incident(light.transform, !wood && !spill);
 
             if (scenario.Kind == ScenarioKind.Withdrawal)
             {
@@ -150,12 +160,11 @@ namespace FirefighterVR.Environment
             }
             decoyClip = AudioClip.Create("Телевизор · сигнал", signal.Length, 1, sampleRate, false);
             decoyClip.SetData(signal, 0);
-            var audio = receiver.AddComponent<AudioSource>();
+            var audio = sound.Track(receiver.transform, .56f);
             audio.clip = decoyClip;
             audio.spatialBlend = 1f;
             audio.minDistance = .55f;
             audio.maxDistance = 4f;
-            audio.volume = .56f;
             audio.loop = true;
             audio.Play();
         }
@@ -166,33 +175,20 @@ namespace FirefighterVR.Environment
             Vector3 player = rig.transform.position;
             bool landing = player.z > .11f && player.z < 4f && player.x > -4f && player.x < 0f
                 && Mathf.Abs(player.y) < .5f;
-            mission.UpdateAssembly(assembly.Contains(player), assembly.Contains(partner.position), landing);
+            bool regrouping = mission.MustReturn || mission.EscortingToAssembly;
             if (mission.MustReturn && !returning)
             {
                 returning = true;
-                BeginReturnRoute();
                 lastDepth = player.z;
             }
-            if (!returning && mission.EscortingToAssembly != escorting)
-            {
-                escorting = mission.EscortingToAssembly;
-                if (escorting) BeginReturnRoute();
-                else entered = false;
-            }
-            if (!entered && !returning && !escorting && !mission.CommandPending && player.z < -.26f)
+            if (regrouping || player.z > .38f) entered = false;
+            else if (!entered && !mission.CommandPending && player.z < -.95f)
             {
                 entered = true;
-                partnerRoute = new[] { approach, entry, hall };
-                next = 0;
+                sound.Follow();
             }
-
-            bool moving = false;
-            if (partnerRoute != null && next < partnerRoute.Length && (!returning || !mission.CommandPending))
-            {
-                moving = !VictimNPC.WalkTo(partner, partnerRoute[next], 1.85f);
-                if (!moving) next++;
-            }
-            partnerVisual.Pose(false, moving);
+            MovePartner(player, regrouping);
+            mission.UpdateAssembly(assembly.Contains(player), assembly.Contains(partner.position), landing);
             if (mission.Withdrawing && !mission.CommandPending && !warned && player.z < lastDepth - .72f)
             {
                 warned = true;
@@ -205,10 +201,72 @@ namespace FirefighterVR.Environment
             RenderSettings.fogDensity = Mathf.Lerp(RenderSettings.fogDensity, targetFog, Time.deltaTime * 2.4f);
         }
 
-        private void BeginReturnRoute()
+        // The same apartment shell is used by all four calls. Only cross the wall
+        // between the two door waypoints, including on an abrupt reversal.
+        private void MovePartner(Vector3 player, bool regrouping)
         {
-            partnerRoute = partner.position.z < 0f ? new[] { entry, approach, regroup } : new[] { approach, regroup };
-            next = 0;
+            Vector3 position = partner.position;
+            Vector3 goal;
+            if (entered)
+            {
+                if (position.z > .67f + .05f || position.z > 0f && Mathf.Abs(position.x - approach.x) > .05f)
+                    goal = approach;
+                else if (position.z > entry.z + .05f) goal = entry;
+                else
+                {
+                    // Trail the player on the wall opposite the rooms. Keep a
+                    // gap at the entrance and move aside if the player doubles back.
+                    float target = Mathf.Clamp(player.x + 1.65f, -10.3f, -3.48f);
+                    if (Mathf.Abs(target - player.x) < 1.15f && player.z > -1.65f)
+                        target = player.x - 1.55f;
+                    if (Mathf.Abs(target - flank) > .42f) flank = target;
+                    goal = new Vector3(flank, 0f, entry.z);
+                }
+            }
+            else if (position.z < 0f && Mathf.Abs(position.x - entry.x) > .05f) goal = entry;
+            else if (position.z < approach.z - .05f) goal = approach;
+            else goal = regrouping ? regroup : standby;
+
+            bool moving = !VictimNPC.WalkTo(partner, goal, regrouping ? 2.45f : 1.95f);
+            if (!moving)
+            {
+                Vector3 look = player - partner.position;
+                look.y = 0f;
+                if (look.sqrMagnitude > .04f)
+                    partner.rotation = Quaternion.Slerp(partner.rotation, Quaternion.LookRotation(look), Time.deltaTime * 5f);
+            }
+            partnerVisual.Pose(false, moving);
+            var head = rig.HeadCamera.transform;
+            Vector3 offset = partner.position - head.position;
+            offset.y = 0f;
+            bool hide = offset.sqrMagnitude < (hidden ? 1.44f : 1.05f)
+                || moving && InWay(new Ray(head.position, head.forward))
+                || BlocksInteraction(rig.LeftHand) || BlocksInteraction(rig.RightHand)
+                || resident && (resident.position - partner.position).sqrMagnitude < .58f;
+            if (hide == hidden) return;
+            hidden = hide;
+            foreach (var mesh in meshes) mesh.forceRenderingOff = hidden;
+        }
+
+        private bool BlocksInteraction(HandController hand)
+        {
+            Ray ray = hand.AimRay;
+            if (!InWay(ray)) return false;
+            if (hand.IsHoldingItem) return true;
+            return Physics.Raycast(ray, out var hit, 2.8f, WorldLayers.AimMask, QueryTriggerInteraction.Collide)
+                && (hit.collider.GetComponentInParent<WorldTarget>() != null
+                    || hit.collider.GetComponentInParent<XRGrabbableItem>() != null);
+        }
+
+        private bool InWay(Ray ray)
+        {
+            Vector3 delta = partner.position - ray.origin;
+            var direction = ray.direction;
+            direction.y = 0f;
+            float distance = Vector3.Dot(delta, direction) / Mathf.Max(.001f, direction.sqrMagnitude);
+            if (distance <= 0f || distance > 5f) return false;
+            Vector3 hit = ray.GetPoint(distance) - partner.position;
+            return hit.y > -.1f && hit.y < 2.06f && hit.x * hit.x + hit.z * hit.z < (hidden ? .29f : .19f);
         }
 
         private void Replace(EquipmentCard card)

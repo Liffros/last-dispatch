@@ -24,9 +24,6 @@ namespace FirefighterVR.Environment
         private CalloutLevel level;
         private StationInterface station;
         private ApartmentLayout layout;
-        private AudioSource radio;
-        private AudioClip radioClip;
-
         private void Awake()
         {
             mission = gameObject.AddComponent<MissionManager>();
@@ -41,7 +38,7 @@ namespace FirefighterVR.Environment
             rig = CreatePlayer(station);
             mission.AttemptStarted += () => LoadLevel(mission.Scenario, true);
             mission.MenuOpened += () => LoadLevel(mission.Scenarios[0], false);
-            CreateRadio();
+            gameObject.AddComponent<DispatchAudio>().Configure(mission, rig);
             LoadLevel(mission.Scenarios[0], false);
             var pointer = layout.Line(layout.Node("Луч взаимодействия", Vector3.zero), layout.Surface(0xFFB45C, true), .003f, .001f);
             station.Configure(mission, rig, uiFont, pointer, interfaceArt);
@@ -106,30 +103,8 @@ namespace FirefighterVR.Environment
             rig.ResetToSpawn();
             Physics.SyncTransforms();
         }
-        private void CreateRadio()
-        {
-            const int frequency = 22050;
-            int count = (int)(frequency * .245f);
-            var samples = new float[count];
-            for (int i = 0; i < count; i++)
-            {
-                float time = i / (float)frequency;
-                float local = time % .126f;
-                float envelope = Mathf.Clamp01(local * 95f) * Mathf.Clamp01((.105f - local) * 62f);
-                samples[i] = .19f * envelope * Mathf.Sin(2f * Mathf.PI * (time < .126f ? 750f : 1020f) * time);
-            }
-            radioClip = AudioClip.Create("Сигнал рации", count, 1, frequency, false);
-            radioClip.SetData(samples, 0);
-            radio = gameObject.AddComponent<AudioSource>();
-            radio.playOnAwake = false;
-            radio.spatialBlend = 0f;
-            radio.volume = .65f;
-            mission.RadioReceived += () => radio.PlayOneShot(radioClip);
-        }
-
         private void OnDestroy()
         {
-            if (radioClip != null) Destroy(radioClip);
             layout?.ReleaseAssets();
         }
     }

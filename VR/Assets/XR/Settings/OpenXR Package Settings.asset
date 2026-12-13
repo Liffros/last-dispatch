@@ -458,6 +458,7 @@ MonoBehaviour:
   - {fileID: -2103782921137661445}
   - {fileID: 6017152299311724945}
   - {fileID: 6395773718767589388}
+  - {fileID: 2746332900874907146}
   - {fileID: -864823966603258297}
   - {fileID: 3389072631350221361}
   - {fileID: -8756569563824212443}
@@ -512,6 +513,28 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
+--- !u!114 &2746332900874907146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a9c5f151084417da7a9278decfecd06, type: 3}
+  m_Name: PicoControllerProfile Standalone
+  m_EditorClassIdentifier: Assembly-CSharp::FirefighterVR.Player.PicoControllerProfile
+  m_enabled: 1
+  nameUi: PICO 4, 4 Ultra and Neo3 Controllers
+  version: 1.0.0
+  featureIdInternal: com.lastdispatch.openxr.input.pico
+  openxrExtensionStrings: XR_BD_controller_interaction XR_BD_ultra_controller_interaction
+  company: Last Dispatch
+  priority: 0
+  targetOpenXRApiVersion:
+  required: 0
+  customRuntimeLoaderName:
 --- !u!114 &6395773718767589388
 MonoBehaviour:
   m_ObjectHideFlags: 0

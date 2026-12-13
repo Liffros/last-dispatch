@@ -29,6 +29,7 @@ namespace FirefighterVR.UI
 
         private readonly List<Button> buttons = new List<Button>();
         private MissionManager mission;
+        private FirefighterVR.Environment.DispatchAudio sound;
         private VRPlayerRig rig;
         private TMP_FontAsset font;
         private DispatchUIArt art;
@@ -50,10 +51,12 @@ namespace FirefighterVR.UI
         private Texture2D panelTexture;
 
         public bool HasPanel => screen != Screen.None;
+        private bool vrStartupFailed;
 
         public void Configure(MissionManager manager, VRPlayerRig player, TMP_FontAsset typeface, LineRenderer line, DispatchUIArt artwork)
         {
             mission = manager;
+            sound = manager.GetComponent<FirefighterVR.Environment.DispatchAudio>();
             rig = player;
             font = typeface;
             pointer = line;
@@ -98,6 +101,17 @@ namespace FirefighterVR.UI
                 Rebuild();
             }
             SyncCursor();
+        }
+
+        internal void ShowVRStartupError()
+        {
+            vrStartupFailed = true;
+            if (screen == Screen.Main) Rebuild();
+        }
+
+        internal void RecenterVRPanel()
+        {
+            if (xr && HasPanel) PlacePanel();
         }
 
         private void Update()
@@ -181,6 +195,7 @@ namespace FirefighterVR.UI
         private void Show(Screen next)
         {
             screen = next;
+            sound.Briefing = next == Screen.Briefing;
             Time.timeScale = mission.InMission && IsPaused() ? 0f : 1f;
             rig.StopEquipment();
             canvas.gameObject.SetActive(HasPanel);
@@ -319,7 +334,7 @@ namespace FirefighterVR.UI
             stateColors.pressedColor = new Color(.69f, .78f, .89f);
             stateColors.fadeDuration = .08f;
             button.colors = stateColors;
-            button.onClick.AddListener(() => action());
+            button.onClick.AddListener(() => { sound.Click(); action(); });
             TextAt(rect, title, 14, 2, w - 28, h - 4, 18, primary ? Ink : selected ? Mint : White, true,
                 left ? TextAnchor.MiddleLeft : TextAnchor.MiddleCenter);
             buttons.Add(button);

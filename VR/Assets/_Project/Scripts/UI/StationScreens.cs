@@ -44,6 +44,12 @@ namespace FirefighterVR.UI
             ButtonAt("Выбрать сценарий", 0, 386, 346, 58, () => Show(Screen.Select), primary: true, left: true);
             ButtonAt("Управление", 0, 458, 165, 48, OpenControls);
             if (!Application.isEditor) ButtonAt("Выход", 177, 458, 169, 48, Application.Quit);
+            if (vrStartupFailed)
+            {
+                var notice = Rect(content, "Состояние VR", 0, 515, 568, 67, Ink);
+                TextAt(notice, "VR недоступен. Игра открылась на мониторе.", 12, 4, 540, 27, 17, Error, true);
+                TextAt(notice, "Проверьте подключение шлема и среду OpenXR.", 12, 29, 540, 30, 17, White);
+            }
         }
 
         private void Heading(string section, string title, string detail = "", Color? color = null, Texture2D icon = null)
@@ -312,7 +318,17 @@ namespace FirefighterVR.UI
             TextAt(vr, "Контроллеры OpenXR", 18, 10, 392, 42, 25, White, true);
             TextAt(pc, "WASD  ·  Ходьба\nМышь  ·  Обзор\nF  ·  Осмотреть или взять\nЛКМ  ·  Подтвердить и подать\nПКМ / G  ·  Отпустить\nR / Tab  ·  Рация / комплект\nEsc  ·  Пауза", 18, 60, 395, 211, 20, Muted, false, TextAnchor.UpperLeft);
             TextAt(vr, "Левый стик  ·  Ходьба\nПравый стик  ·  Поворот\nGrip  ·  Взять или отпустить\nTrigger  ·  Осмотр, подтверждение и подача\nA / X  ·  Рация\nB / Y  ·  Комплект\nНажатие стика  ·  Пауза / назад", 18, 60, 395, 211, 20, Muted, false, TextAnchor.UpperLeft);
+            VolumeRow("Музыка", 303, true);
+            VolumeRow("Эффекты", 625, false);
             ButtonAt("Назад", Inset, 501, 240, 51, () => Show(controlsReturn), primary: true);
+        }
+
+        private void VolumeRow(string title, int x, bool score)
+        {
+            float volume = score ? sound.Music : sound.Effects;
+            TextAt(content, $"{title} {volume * 100f:0}%", x, 501, 164, 51, 19, White, true);
+            ButtonAt("-", x + 168, 501, 60, 51, () => { sound.Adjust(score, -1); Rebuild(); }, available: volume > .001f);
+            ButtonAt("+", x + 236, 501, 60, 51, () => { sound.Adjust(score, 1); Rebuild(); }, available: volume < .999f);
         }
 
         private void BuildResults()
